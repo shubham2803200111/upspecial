@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPPSC Purvavlokan: Uttar Pradesh Special — Part 1 (Chapters 1–11 Complete)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f172a; }
+    .match-table { width: 100%; border-collapse: collapse; margin: 0.75rem 0; font-size: 0.875rem; background: #fff; border: 1px solid #cbd5e1; border-radius: 0.5rem; overflow: hidden; }
+    .match-table th { background: #1e293b; color: #f8fafc; text-align: left; padding: 0.5rem 0.75rem; font-weight: 600; }
+    .match-table td { padding: 0.45rem 0.75rem; border-top: 1px solid #e2e8f0; color: #1e293b; }
+    .match-table tr:nth-child(even) td { background: #f8fafc; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- TOP HEADER -->
+  <header class="bg-slate-900 text-white shadow-md sticky top-0 z-40 border-b border-slate-700">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2 py-0.5 rounded bg-amber-500 text-slate-950 font-extrabold text-xs">UPPSC PURVAVLOKAN</span>
+            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-white">
+              Uttar Pradesh Special — Part 1 (Chapters 1–11 Complete)
+            </h1>
+          </div>
+          <p class="text-xs text-slate-300 mt-0.5">
+            Pages 1094–1128 • All <span id="hdrTotalQ" class="font-bold text-amber-400">258</span> Verbatim PYQs • <span id="saveStatus" class="text-emerald-400 font-semibold">Auto-Saved</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Timer -->
+          <div class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 font-mono text-xs sm:text-sm text-slate-100">
+            ⏱ <span id="timerBox">00:00</span>
+          </div>
+
+          <!-- Download HTML Button -->
+          <button onclick="downloadStandaloneHTML()" class="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm shadow transition flex items-center gap-1.5">
+            <span>⬇</span>
+            <span>Download HTML</span>
+          </button>
+
+          <!-- View Analytics / Scorecard -->
+          <button onclick="openScorecardModal()" class="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow transition">
+            📊 View Analytics / Scorecard
+          </button>
+        </div>
+      </div>
+
+      <!-- Sub-bar: Mode, Negative Marking & Reset -->
+      <div class="mt-2.5 pt-2.5 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex rounded-lg bg-slate-800 p-0.5 border border-slate-700">
+            <button id="btnModePractice" onclick="setMode('practice')" class="px-2.5 py-1 rounded-md font-bold transition">Practice Mode</button>
+            <button id="btnModeExam" onclick="setMode('exam')" class="px-2.5 py-1 rounded-md font-semibold transition">Exam Mode</button>
+          </div>
+          <div class="inline-flex rounded-lg bg-slate-800 p-0.5 border border-slate-700">
+            <button id="btnNegOn" onclick="setNegMarking(true)" class="px-2.5 py-1 rounded-md font-bold transition">+1 / -0.33</button>
+            <button id="btnNegOff" onclick="setNegMarking(false)" class="px-2.5 py-1 rounded-md font-semibold transition">+1 / 0</button>
+          </div>
+          <span class="hidden md:inline text-slate-300">
+            Solved: <strong id="hdrSolved" class="text-white">0</strong>/258 |
+            Right: <strong id="hdrRight" class="text-emerald-400">0</strong> |
+            Wrong: <strong id="hdrWrong" class="text-rose-400">0</strong>
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button onclick="openResetModal()" class="px-2.5 py-1.5 rounded-lg bg-rose-950/70 hover:bg-rose-900 text-rose-200 border border-rose-800 font-semibold transition">
+            ↺ Reset Progress
+          </button>
+          <button onclick="toggleMobileGrid()" class="lg:hidden px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold">
+            Grid
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CHAPTER FILTER BAR -->
+  <section class="bg-white border-b border-slate-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 space-y-2.5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-2 flex-1">
+          <label for="chapterSelect" class="text-xs font-extrabold uppercase tracking-wider text-slate-700 shrink-0">
+            Select Chapter (1–11):
+          </label>
+          <select id="chapterSelect" onchange="selectChapter(this.value)" class="w-full md:max-w-xl bg-slate-50 border border-slate-300 focus:border-slate-900 rounded-lg px-3 py-2 text-xs sm:text-sm font-bold text-slate-900 outline-none">
+          </select>
+        </div>
+
+        <div class="flex items-center gap-3 text-xs font-semibold text-slate-700 bg-slate-100 px-3 py-2 rounded-lg border border-slate-200 shrink-0">
+          <span>Filter Total: <strong id="fltTotal" class="text-slate-900">258</strong></span>
+          <span class="text-emerald-700 font-bold">Right: <span id="fltRight">0</span></span>
+          <span class="text-rose-700 font-bold">Wrong: <span id="fltWrong">0</span></span>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Chapter Pills -->
+      <div id="chapterPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1"></div>
+    </div>
+  </section>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+    <!-- LEFT 8 COLS: QUESTION CARD -->
+    <div class="lg:col-span-8 space-y-4">
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+        <!-- Card Top Ribbon -->
+        <div class="bg-slate-100 px-4 sm:px-6 py-3 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="qBadgeNum" class="px-2.5 py-1 rounded-md bg-slate-900 text-amber-400 font-extrabold text-xs sm:text-sm">
+              Q. 1 / 258
+            </span>
+            <span id="qBadgeChapter" class="px-2.5 py-1 rounded-md bg-indigo-100 text-indigo-900 font-bold text-xs">
+              Historical Scenario
+            </span>
+            <span id="qBadgeExam" class="px-2.5 py-1 rounded-md bg-amber-100 text-amber-950 border border-amber-300 font-semibold text-xs">
+              U.P.P.C.S. (Mains) 2017
+            </span>
+          </div>
+
+          <button id="btnMarkReview" onclick="toggleMark()" class="px-3 py-1.5 rounded-lg border text-xs font-bold transition">
+            🚩 Mark for Review
+          </button>
+        </div>
+
+        <!-- Question Body -->
+        <div class="p-4 sm:p-6 space-y-5">
+          <div id="qText" class="text-base sm:text-[17px] font-semibold text-slate-900 leading-relaxed"></div>
+
+          <!-- Clickable Options -->
+          <div id="optionsBox" class="space-y-2.5"></div>
+
+          <!-- Instant Explanation Panel (Practice Mode) -->
+          <div id="expPanel" class="hidden rounded-xl border-2 p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div id="expVerdict" class="font-extrabold text-sm sm:text-base"></div>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded bg-slate-200 text-slate-800">
+                Ghatna Chakra Explanation
+              </span>
+            </div>
+            <div id="expBody" class="text-xs sm:text-sm text-slate-800 leading-relaxed"></div>
+          </div>
+        </div>
+
+        <!-- Card Footer -->
+        <div class="bg-slate-100 px-4 sm:px-6 py-3.5 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <button id="btnPrev" onclick="moveQuestion(-1)" class="px-4 py-2 rounded-lg bg-white hover:bg-slate-200 text-slate-800 border border-slate-300 font-bold text-xs sm:text-sm transition disabled:opacity-40 disabled:pointer-events-none">
+              ← Previous
+            </button>
+            <button onclick="clearCurrentAnswer()" class="px-3.5 py-2 rounded-lg bg-white hover:bg-rose-50 text-slate-600 hover:text-rose-700 border border-slate-300 font-semibold text-xs sm:text-sm transition">
+              Clear
+            </button>
+          </div>
+
+          <div class="hidden sm:flex items-center gap-2 text-[11px] text-slate-500 font-medium">
+            <kbd class="px-1.5 py-0.5 bg-white border border-slate-300 rounded">A–D</kbd> Answer
+            <kbd class="px-1.5 py-0.5 bg-white border border-slate-300 rounded">←/→</kbd> Prev/Next
+            <kbd class="px-1.5 py-0.5 bg-white border border-slate-300 rounded">M</kbd> Mark
+          </div>
+
+          <button id="btnNext" onclick="moveQuestion(1)" class="px-5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-amber-400 font-extrabold text-xs sm:text-sm shadow transition">
+            Save & Next →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT 4 COLS: QUESTION NAVIGATION GRID -->
+    <aside id="gridSidebar" class="hidden lg:block lg:col-span-4 bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden sticky top-28">
+      <div class="bg-slate-900 text-white px-4 py-3 flex items-center justify-between">
+        <div>
+          <h2 class="font-bold text-sm text-amber-400">Question Navigation Grid</h2>
+          <p class="text-[11px] text-slate-300">Green = Right • Red = Wrong • Amber = Marked</p>
+        </div>
+        <button onclick="toggleMobileGrid()" class="lg:hidden text-slate-300 hover:text-white font-bold px-2">✕</button>
+      </div>
+
+      <!-- Status Filter Pills -->
+      <div id="statusFilterBar" class="p-2.5 bg-slate-50 border-b border-slate-200 flex flex-wrap gap-1"></div>
+
+      <!-- Direct Jump to Q# -->
+      <div class="px-3 py-2 bg-white border-b border-slate-200 flex items-center gap-2">
+        <input id="jumpQInput" type="number" min="1" placeholder="Jump to Q# (1–258)..." onkeydown="if(event.key==='Enter') jumpToInputQ()" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold outline-none focus:border-slate-900" />
+        <button onclick="jumpToInputQ()" class="px-3 py-1.5 rounded-lg bg-slate-900 text-amber-400 font-bold text-xs shrink-0 hover:bg-slate-800">
+          Go
+        </button>
+      </div>
+
+      <!-- Color Legend -->
+      <div class="p-2.5 bg-slate-50 border-b border-slate-200 grid grid-cols-2 gap-1.5 text-[11px] font-bold">
+        <div class="flex items-center gap-1.5 text-emerald-700">
+          <span class="w-3.5 h-3.5 rounded bg-emerald-600 inline-block"></span>
+          <span>Right: <span id="legRight">0</span></span>
+        </div>
+        <div class="flex items-center gap-1.5 text-rose-700">
+          <span class="w-3.5 h-3.5 rounded bg-rose-600 inline-block"></span>
+          <span>Wrong: <span id="legWrong">0</span></span>
+        </div>
+        <div class="flex items-center gap-1.5 text-amber-700">
+          <span class="w-3.5 h-3.5 rounded bg-amber-500 inline-block"></span>
+          <span>Marked: <span id="legMarked">0</span></span>
+        </div>
+        <div class="flex items-center gap-1.5 text-slate-600">
+          <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300 inline-block"></span>
+          <span>Unanswered: <span id="legUnans">0</span></span>
+        </div>
+      </div>
+
+      <!-- Grid Buttons -->
+      <div id="questionGrid" class="p-3 grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-6 gap-1.5 max-h-[46vh] overflow-y-auto"></div>
+
+      <div class="p-3 bg-slate-100 border-t border-slate-200">
+        <button onclick="openScorecardModal()" class="w-full py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-amber-400 font-extrabold text-xs sm:text-sm transition">
+          📊 View Analytics / Scorecard
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ANALYTICS / SCORECARD MODAL -->
+  <div id="scorecardModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-5xl w-full border border-slate-300 shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
+      <div class="bg-slate-900 px-5 py-4 text-white flex flex-wrap items-center justify-between gap-2 shrink-0">
+        <div>
+          <h2 class="text-base sm:text-lg font-extrabold text-amber-400">UP Special Part 1 (Chapters 1–11) — Analytics & Scorecard</h2>
+          <p class="text-xs text-slate-300">Chapter-wise accuracy breakdown across all 258 UPPSC questions</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="closeScorecardModal()" class="px-3.5 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-bold text-xs sm:text-sm">
+            ✕ Close
+          </button>
+        </div>
+      </div>
+
+      <div class="p-4 sm:p-6 overflow-y-auto space-y-5">
+        <!-- Summary KPI Cards -->
+        <div id="kpiSummaryRow" class="grid grid-cols-2 sm:grid-cols-5 gap-3"></div>
+
+        <!-- Chapter-wise Breakdown Table -->
+        <div class="border border-slate-200 rounded-xl overflow-hidden">
+          <div class="bg-slate-100 px-4 py-2.5 border-b border-slate-200 font-bold text-xs sm:text-sm text-slate-800">
+            Chapter-Wise Accuracy Breakdown (Chapters 1–11)
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-800 text-white">
+                  <th class="py-2.5 px-3 font-bold">#</th>
+                  <th class="py-2.5 px-3 font-bold">Chapter Name</th>
+                  <th class="py-2.5 px-3 text-center font-bold">Total</th>
+                  <th class="py-2.5 px-3 text-center font-bold">Right</th>
+                  <th class="py-2.5 px-3 text-center font-bold">Wrong</th>
+                  <th class="py-2.5 px-3 text-center font-bold">Accuracy</th>
+                  <th class="py-2.5 px-3 text-right font-bold">Action</th>
+                </tr>
+              </thead>
+              <tbody id="chapterAnalyticsBody" class="divide-y divide-slate-200"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESET CONFIRMATION MODAL -->
+  <div id="resetModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 flex items-center justify-center p-4">
+    <div class="bg-white rounded-xl max-w-md w-full border border-slate-300 shadow-2xl overflow-hidden">
+      <div class="bg-slate-900 px-5 py-3.5 text-white font-bold text-base text-amber-400">
+        ⚠️ Reset All Progress?
+      </div>
+      <div class="p-5 text-sm text-slate-700 space-y-2">
+        <p>This will clear all 258 saved responses, marked questions, and your timer.</p>
+        <p class="font-bold text-rose-600">Are you sure you want to reset?</p>
+      </div>
+      <div class="px-5 py-3 bg-slate-100 border-t border-slate-200 flex justify-end gap-2">
+        <button onclick="closeResetModal()" class="px-4 py-2 rounded-lg bg-white border border-slate-300 text-slate-700 font-bold text-xs sm:text-sm">Cancel</button>
+        <button onclick="confirmReset()" class="px-4 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs sm:text-sm">Yes, Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. CHAPTERS 1 TO 11 OF UTTAR PRADESH SPECIAL (upspecial.pdf, Pages 1094-1128)
+    // =========================================================================
+    const CHAPTERS = [
+      "Historical Scenario",                      // 0 (27 Qs)
+      "Political Scenario",                       // 1 (29 Qs)
+      "Economic Scenario",                        // 2 (48 Qs)
+      "Geographical Scenario",                    // 3 (14 Qs)
+      "Climate and Forest",                       // 4 (7 Qs)
+      "Population and Urbanisation",              // 5 (49 Qs)
+      "Wildlife & Bird Sanctuaries",              // 6 (9 Qs)
+      "Mineral Resources",                        // 7 (7 Qs)
+      "Agriculture, Soil and Crops",              // 8 (36 Qs)
+      "Dams, Rivers and Means of Irrigation",     // 9 (19 Qs)
+      "Transportation"                            // 10 (13 Qs)
+    ];
+
+    // Helper to build clean HTML matching tables concisely
+    function tbl(h1, h2, rows) {
+      let s = `<table class="match-table"><tr><th>${h1}</th><th>${h2}</th></tr>`;
+      for (const r of rows) s += `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`;
+      return s + `</table>`;
+    }
+
+    // =========================================================================
+    // 2. ALL 258 VERBATIM QUESTIONS (TUPLE: [id, chapIdx, qHTML, opts, key, exam, exp])
+    // =========================================================================
+    const RAW_TUPLES = [
+      // --- CHAPTER 1: Historical Scenario (27 Qs: 1-27) ---
+      [1,0,"'The culture of Uttar Pradesh has a historical past.' It consists of which amongst the following:<br>i. Buddha &nbsp; ii. Rama &nbsp; iii. Nawab &nbsp; iv. Maharaj<br>Select the correct answer from the codes given below:",["i, ii and iii","ii, iii and iv","iii, iv and i","iv, i and ii"],"c","U.P. P.C.S. (Mains) 2017","Authentic historical and archaeological evidence exists for Buddha, Nawabs, and Maharajas, whereas information about Rama derives from the epic Ramayana."],
+      [2,0,"The archaeological finds from Alamgirpur in Ghaziabad district reflected the :",["Harappa Culture","Vedic Culture","Mauryan Culture","Gupta Period Culture"],"a","U.P.P.C.S. (Mains) 2005","Alamgirpur (excavated by Yajnadatta Sharma near the Hindon River in Meerut) is the easternmost Harappan site and reflects late Harappan culture."],
+      [3,0,"Which of the following archaeological sites related to Indus Valley civilization are situated in present day Uttar Pradesh ?<br>1. Mandi &nbsp; 2. Rakhigarhi &nbsp; 3. Hulas",["1 and 2","Only 3","1 and 3","Only 1"],"c","U.P.P.C.S. (Pre) 2025","Mandi (Muzaffarnagar) and Hulas (Saharanpur) are IVC sites in Uttar Pradesh, whereas Rakhigarhi is in Hisar, Haryana."],
+      [4,0,"With reference to the Cultural heritage of Uttar Pradesh which of the following statement/is/are Correct?<br>(1) The Oldest Evidence of agriculture in the global context has been obtained from many Excavated sites in this Region.<br>(2) The Oldest cultivated food Grains are Barley and Paddy",["Only 1","Only 2","Both 1 and 2","Neither 1 or 2"],"a","U.P.R.O./A.R.O (Pre) 2021","Lahuradewa in Sant Kabir Nagar (U.P.) yielded the earliest evidence of rice cultivation (8000–7000 B.C.), not barley. Hence only statement 1 is correct."],
+      [5,0,"Begam Samru built a very famous Church in",["Mount Abu","Nainital","Sardhana","Kanpur"],"c","U.P.P.C.S. (Mains) 2012","Begum Samru (died 1836 A.D.) built a famous Roman Catholic church at Sardhana near Meerut."],
+      [6,0,"The famous tomb of wife of Nawab Shuja-ud-Daula, 'Bahu Begam Tomb' is situated at which of the following places?",["Azamgarh","Lucknow","Prayagraj","Faizabad"],"d","U.P.R.O./A.R.O (Mains) 2016","The mausoleum of Nawab Shuja-ud-Daula's Begum (Ummat-ul-Zohra Bano), known as Bahu Begum Tomb, is situated in Faizabad (Ayodhya)."],
+      [7,0,"Which of the following is not correctly matched ?",["Josh — Malihabad","Raghupati Sahay Firaq — Kanpur","Jigar — Moradabad","Chakbast — Lucknow"],"b","U.P.P.C.S. (Mains) 2005, 2012","Raghupati Sahay 'Firaq Gorakhpuri' was born in Gorakhpur and worked in Allahabad (Prayagraj), not Kanpur."],
+      [8,0,"Who among the following was born in Agra ?",["Mir Taqi","Amir Khusro","Firaq","Ghalib"],"a & d","U.P. R.O./A.R.O. (Pre) 2016","Both Mir Taqi Mir and Mirza Ghalib were born in Agra. Amir Khusrau was born in Patiyali (Kasganj) and Firaq in Gorakhpur."],
+      [9,0,"Which of the following pairs is not correctly matched?",["Amir Khusrau — Etah","Mirza Ghalib — Agra","Josh — Malihabad","Ram Prasad Bismil — Allahabad"],"d","U.P.P.C.S. (Mains) 2009","Ram Prasad Bismil was born in Shahjahanpur in 1897 and hanged in Gorakhpur in 1927; he was not associated with Allahabad."],
+      [10,0,"Ministry of Culture, Government of India as part of Azadi ka Amrit Mahotsav celebrated the birth anniversary of Shaheed Ram Prasad Bismil in June, 2021 at which one of the following places in Uttar Pradesh?",["Chauri Chaura","Shahjahanpur","Rampur","Ballia"],"b","U.P.P.C.S. (Pre) 2021","On 11 June 2021, the birth anniversary of Shaheed Ram Prasad Bismil was celebrated at his birthplace Shahjahanpur."],
+      [11,0,"Allahabad placed Alfred Park was renamed after the name of -",["Bhagat Singh","Chandra Shekhar Azad","Subhash Chandra Bose","Motilal Nehru"],"b","U.P.P.C.S. (Mains) 2015","Alfred Park (Company Bagh) in Prayagraj was renamed Amar Shaheed Chandrashekhar Azad Park after his martyrdom there on 27 February 1931."],
+      [12,0,"Motilal Nehru Children Museum is located in",["Agra","Allahabad","Lucknow","Varanasi"],"c","U.P.P.C.S. (Mains) 2010","Motilal Nehru Children's Museum is located in Lucknow, Uttar Pradesh."],
+      [13,0,"Bharat Kala Bhawan museum is situated in :",["Allahabad","Lucknow","Mathura","Varanasi"],"d","U.P.P.C.S. (Mains) 2006","Bharat Kala Bhavan Museum is located inside Banaras Hindu University (BHU), Varanasi."],
+      [14,0,"Which of the following pairs is not correctly matched?",["Vindhyachal — Mirzapur","Deva Sharif — Barabanki","Hastinapur — Meerut","Shringverpur — Faizabad"],"d","U.P.P.C.S. (Mains) 2014","Shringverpur is located in Prayagraj (Allahabad) district, not Faizabad."],
+      [15,0,"Maharshi Valmiki Ashram is located in",["Shravasti","Bithoor","Kalpi","None of the above"],"b","U.P.P.C.S. (Pre) 2007","Maharshi Valmiki Ashram is located at Bithoor on the banks of the Ganga near Kanpur."],
+      [16,0,"The famous Bharatmata Temple is located in -",["Lucknow","Varanasi","Allahabad","Meerut"],"b","U.P.P.C.S. (Mains) 2015","Bharat Mata Temple is located in Mahatma Gandhi Kashi Vidyapith campus, Varanasi, built by Babu Shiv Prasad Gupta and inaugurated by Mahatma Gandhi in 1936."],
+      [17,0,"Sarnath is located in -",["Kerala","Maharashtra","Gujarat","Uttar Pradesh"],"d","U.P.P.C.S. (Mains) 2004","Sarnath (Rishipattana), where Lord Buddha gave his first sermon (Dharmachakrapravartana), is in Varanasi district, Uttar Pradesh."],
+      [18,0,"Dayal Bagh in Agra is associated with -",["Kabir Panth","Nath Sampradaya","Ramanuj Sampradaya","Radha Swami sect"],"d","U.P.P.C.S. (Mains) 2008","Dayalbagh in Agra is the headquarters of the Radhasoami Satsang sect."],
+      [19,0,"Match List-I with the List-II and select the correct answer from the code given below:"+tbl("List-I","List-II",[["A. Fatehpur Sikri","1. Iltutmish"],["B. Jaunpur City","2. Sikandar Lodi"],["C. Agra City","3. Akbar"],["D. Jama Masjid, Badaun","4. Feroz Shah Tughlaq"]]),["A-3, B-4, C-2, D-1","A-1, B-2, C-3, D-4","A-2, B-4, C-1, D-3","A-4, B-3, C-2, D-1"],"a","U.P.P.C.S. (Mains) 2014","Fatehpur Sikri — Akbar; Jaunpur — Firoz Shah Tughlaq; Agra — Sikandar Lodi; Jama Masjid Badaun — Iltutmish."],
+      [20,0,"Whose tomb is in Chunargarh, he is -",["Adi Shankaracharya","Bharthari","Chaitanya","Ramananda"],"b","U.P.P.C.S. (Pre) 2006","Inside Chunar Fort (Mirzapur) lies the Samadhi of King Bhartrihari (Bharthari) along with Sonwa Mandap and Bawan Khambha."],
+      [21,0,"Match List-I and List-II and select the correct answer from the code given below :"+tbl("List-I","List-II",[["A. Kanak Bhavan","1. Barabanki"],["B. Kamadgiri Mountains","2. Banda"],["C. Kalinjar Fort","3. Chitrakoot"],["D. Deva Sharif","4. Ayodhya"]]),["A-1, B-2, C-3, D-4","A-4, B-3, C-2, D-1","A-2, B-4, C-1, D-3","A-2, B-4, C-3, D-1"],"b","U.P.P.C.S. (Mains) 2008","Kanak Bhavan — Ayodhya; Kamadgiri Mountain — Chitrakoot; Kalinjar Fort — Banda; Deva Sharif — Barabanki."],
+      [22,0,"Match List-I and List-II and select the correct answer using the code given below the lists:"+tbl("List-I (Historical Building in U.P.)","List-II (Place)",[["A. Chaurashi Gumbad","1. Chitrakoot"],["B. Jama Maszid","2. Kushinagar"],["C. Bauddha Stupa","3. Moradabad"],["D. Kamadgiri Mountains","4. Jalaun"]]),["A-1, B-2, C-3, D-4","A-4, B-2, C-3, D-1","A-4, B-3, C-2, D-1","A-3, B-4, C-1, D-2"],"c","U.P.R.O./A.R.O. (Spl.) (Pre) 2010","Chaurasi Gumbad — Kalpi (Jalaun); Jama Masjid — Moradabad; Buddhist Stupa — Kushinagar; Kamadgiri Mountain — Chitrakoot."],
+      [23,0,"Consider the following statements regarding Lucknow Metropolitan:<br>1. In the later half of 18th Century, Nawab Asaf-ud-daula developed the town in a planned manner.<br>2. In British period, Sir Harcourt Butler gave attention to its shapely development.<br>3. Residential area is found on 23% part of the total land of the Metropolis.",["Only 2","1 and 2","2 and 3","1, 2 and 3"],"b","U.P.R.O./A.R.O. (Mains) 2017","Nawab Asaf-ud-Daula shifted the capital to Lucknow in 1775 and Sir Harcourt Butler aided its planned growth; ~55% (not 23%) is residential."],
+      [24,0,"In the context of the sessions of the Indian National Congress held at different places in Uttar Pradesh, match List-I with List-II:"+tbl("List-I (Place)","List-II (Year)",[["A. Meerut","1. 1916"],["B. Kanpur","2. 1905"],["C. Lucknow","3. 1946"],["D. Banaras","4. 1925"]]),["A-1, B-4, C-3, D-2","A-3, B-1, C-2, D-4","A-3, B-4, C-1, D-2","A-2, B-3, C-4, D-1"],"c","U.P.R.O./A.R.O. (Pre) 2021","Meerut — 1946; Kanpur — 1925; Lucknow — 1916; Banaras — 1905."],
+      [25,0,"Match List-I with List-II and select the correct answer using the code given below the Lists:"+tbl("List-I (Year of Congress Session)","List-II (Place of Congress Session in U.P.)",[["A. 1892","1. Lucknow"],["B. 1905","2. Allahabad"],["C. 1936","3. Meerut"],["D. 1946","4. Varanasi"]]),["A-3, B-4, C-2, D-1","A-2, B-3, C-1, D-4","A-2, B-4, C-1, D-3","A-1, B-2, C-4, D-3"],"c","U.P.P.C.S. (Mains) 2006","1892 — Allahabad (W.C. Bonnerjee); 1905 — Varanasi (Gokhale); 1936 — Lucknow (J.L. Nehru); 1946 — Meerut (J.B. Kripalani)."],
+      [26,0,"In which of the following districts of U.P. the fort of Kalinjar is situated?",["Jhansi","Banda","Chitrakoot","Jalaun"],"b","U.P.R.O./A.R.O. (Mains) 2013","Kalinjar Fort is located in Banda district of Bundelkhand, Uttar Pradesh."],
+      [27,0,"On which date 'Uttar Pradesh Day' is celebrated?",["25 January","23 January","26 January","24 January"],"d","U.P.P.C.S.(Pre) 2022","Uttar Pradesh Day is celebrated on 24 January (commemorating 24 January 1950 when United Provinces became Uttar Pradesh)."],
+
+      // --- CHAPTER 2: Political Scenario (29 Qs: 28-56) ---
+      [28,1,"Match the years with the names Uttar Pradesh has been given from time to time:"+tbl("Name","Year",[["A. North Western Provinces","1. 1950"],["B. United Provinces of Agra and Oudh","2. 1937"],["C. United Provinces","3. 1877"],["D. Uttar Pradesh","4. 1836"]]),["A-4, B-2, C-3, D-1 (Options repeated in paper)","A-4, B-3, C-2, D-1 (Actual: 1836, 1902, 1937, 1950)","A-4, B-2, C-3, D-1","A-4, B-2, C-3, D-1"],"*","U.P.P.C.S. (Spl.) (Mains) 2008","UPPSC marked (*) due to identical printed options: North-Western Provinces (1836), NWP of Agra & Oudh (1877), United Provinces of Agra & Oudh (1902), United Provinces (1937), Uttar Pradesh (1950)."],
+      [29,1,"The first Governor of Uttar Pradesh was -",["B.G. Reddy","K.M. Munshi","Sarojini Naidu","V.V. Giri"],"c","U.P.P.C.S. (Mains) 2010","Mrs. Sarojini Naidu (15 Aug 1947 – 2 Mar 1949) was the first Governor of Uttar Pradesh."],
+      [30,1,"Below is the list of persons who have been the chief minister of Uttar Pradesh:<br>1. Charan Singh &nbsp; 2. Kamalapati Tripathi &nbsp; 3. Sampurnanand &nbsp; 4. Sucheta Kriplani<br>Identify the correct chronological order of their tenure:",["3, 1, 4 and 2","3, 4, 1 and 2","3, 2, 1 and 4","1, 3, 4 and 2"],"b","U.P. Lower Sub. (Pre) 1998","Dr. Sampurnanand (1954–60) → Sucheta Kripalani (1963–67) → Charan Singh (1967–68) → Kamalapati Tripathi (1971–73)."],
+      [31,1,"Who among the following has not been the Chief Minister of Uttar Pradesh?",["Govind Ballabh Pant","T.N. Singh","Nityanand Swami","Ram Naresh Yadav"],"c","U.P.R.O./A.R.O. (Mains) 2013","Nityanand Swami was the first Chief Minister of Uttarakhand (2000–2001), not Uttar Pradesh."],
+      [32,1,"How many women have served as the Chief Minister of Uttar Pradesh till now ?",["0","1","2","3"],"c","U.P.P.C.S. (Mains) 2015","Two women have served as Chief Minister of Uttar Pradesh: Sucheta Kripalani and Mayawati."],
+      [33,1,"First Chairman of UP legislative assembly was -",["Madan Mohan Verma","Purushottam Das Tandon","Aatmaram Govind Kher","Nafisul Hasan"],"b","U.P.P.C.S. (Mains) 2015","Purushottam Das Tandon was the first Speaker of the Uttar Pradesh Legislative Assembly."],
+      [34,1,"The State Logo of Uttar Pradesh does not have -",["Fishes","Bow","Arrow","Peacock"],"d","U.P.P.C.S. (Mains) 2014","The State Emblem of Uttar Pradesh contains a pair of fishes, a bow and arrow, and river waves—not a peacock."],
+      [35,1,"Which of the following is the state flower of Uttar Pradesh?",["Tesu","Rose","Neel Kamal","Champa"],"a","U.P. P.C.S. (Mains) 2016","The State Flower of Uttar Pradesh is Tesu (Palash). State Animal: Barasingha; State Bird: Sarus Crane; State Tree: Ashoka."],
+      [36,1,"With reference to the representation of Uttar Pradesh in Parliament, which of the following statement/s is/are correct?<br>(1) Uttar Pradesh has 31 seats allotted for Rajya Sabha.<br>(2) 80 members of Lok Sabha are elected from Uttar Pradesh.",["Neither 1 nor 2","Only 1","Only 2","Both 1 and 2"],"d","U.P.P.S.C. (Pre) 2023","Uttar Pradesh sends 80 members to the Lok Sabha and 31 members to the Rajya Sabha."],
+      [37,1,"In Assembly elections of Uttar Pradesh held in Feb. 2002 the position of elected MLAs of main political parties has been :<br>(SP | BSP | BJP | Congress)",["141 | 99 | 97 | 27","142 | 102 | 92 | 23","143 | 98 | 88 | 25","145 | 101 | 94 | 26"],"c","U.P.P.C.S. (Pre) 2002","In the 2002 U.P. Assembly elections, SP won 143, BSP 98, BJP 88, and Congress 25 seats."],
+      [38,1,"Who has been unanimously elected as the speaker of 16th Legislative Assembly of Uttar Pradesh?",["Sukhdeo Rajbhar","Mata Prasad Pandey","Syed Ahmad Bukhari","Naresh Uttam"],"b","U.P.P.C.S. (Mains) 2012","Mata Prasad Pandey was elected Speaker of the 16th Legislative Assembly in April 2012 (Satish Mahana is Speaker of the 18th Assembly)."],
+      [39,1,"How many women have been elected in the UP legislative assembly elections of 2012?",["58","35","49","17"],"b","U.P.P.C.S.(Pre) 2012","In the 2012 U.P. Legislative Assembly elections, 35 women were elected (47 women were elected in 2022)."],
+      [40,1,"The total number of Urban Local Bodies, for which elections were held in Uttar Pradesh in November, 2017 is:",["653","652","651","650"],"b","U.P.P.S.C. (GIC) 2017","In November 2017, elections were held for 652 urban local bodies in U.P. (in 2023 elections were held for 760 urban local bodies)."],
+      [41,1,"The total number of members of Uttar Pradesh Legislative Council is-",["105","106","107","108"],"*","U.P.P.C.S.(Pre) 2013","Before Uttarakhand's creation, the U.P. Legislative Council had 108 members; currently its total strength is 100."],
+      [42,1,"The Mayor of any city in Uttar Pradesh is<br>1. its first citizen<br>2. ex-officio member of municipal corporation<br>3. ex-officio chairman of the executive committee.<br>4. Control the entire executive machinery.",["1 and 2","1, 2 and 3","2, 3 and 4","1, 2, 3 and 4"],"b","U.P.P.C.S. (Pre) 2009; U.P.P.C.S. (Spl.) (Mains) 2008","The Mayor is first citizen, ex-officio member of the Corporation, and ex-officio Chairman of the Executive Committee; executive powers vest in the Municipal Commissioner."],
+      [43,1,"Which of the following statements is not correct?",["Some of the cities in Uttar Pradesh have obtained the status of the municipal corporation.","Cities are given the status of the corporation on political causes.","Municipal corporation is formed on the basis of some principles.","There is a separate law for the municipal corporation in Uttar Pradesh."],"b","U.P.R.O./A.R.O. (Mains) 2014","Municipal Corporation status is granted under Section 4 of the U.P. Municipal Corporation Act, 1959—not on political grounds. U.P. currently has 17 Municipal Corporations."],
+      [44,1,"Which one of the following cities of Uttar Pradesh does not have a municipal corporation ?",["Aligarh","Faizabad","Moradabad","Saharanpur"],"b","U.P.P.C.S. (Mains) 2010","At the time of the exam (2010), Faizabad was a Municipal Council (later Ayodhya-Faizabad was upgraded to Ayodhya Municipal Corporation in May 2017)."],
+      [45,1,"Match List-I with List-II and select the correct answer using the code given below the Lists:"+tbl("List-I (Urban/Rural)","List-II (Local Self Government)",[["A. Jhansi","1. Municipal Self Government"],["B. Machhali Shahar","2. Regional Committee"],["C. Tundla","3. Nagar Panchayat"],["D. Saifai","4. Municipal Panchayat"]]),["A-1, B-2, C-3, D-4","A-4, B-1, C-3, D-2","A-1, B-4, C-2, D-3","A-3, B-4, C-2, D-1"],"b","U.P.P.C.S. (Pre) 2009","Jhansi — Municipal Corporation; Machhlishahr — Nagar Panchayat; Tundla — Municipal Council; Saifai — Area/Regional Committee."],
+      [46,1,"Presently which of the following are there in Lucknow<br>1. Jal Sansthan &nbsp; 2. Municipal Corporation &nbsp; 3. Development Authority &nbsp; 4. District Urban Development Agency.",["Only 1 & 2","Only 1, 2 and 3","Only 2, 3 and 4","All the four"],"d","U.P.R.O./A.R.O. (Mains) 2010","All four civic bodies operate in Lucknow."],
+      [47,1,"Assertion (A) : In Uttar Pradesh, the main tax imposed by Zila Panchayat is circumstances and property tax.<br>Reason (R) : It is levied on all persons residing in the territory of the Zila Panchayat.",["Both A and R are true and R is the correct explanation of A","Both A and R are true but R is not a correct explanation of A","A is true, but R is false","A is false, but R is true"],"c","U.P.P.C.S. (Mains) Spl. 2004","Circumstances and property tax is levied only on persons assessed as liable by the assessing officer, not on all residents."],
+      [48,1,"A Gram Pradhan in Uttar Pradesh is elected -<br>1. by all the adults living in the territory of the Panchayat<br>2. by all the voters included in electoral rolls for the Panchayat's territory<br>3. by members of the Gram Panchayat.<br>4. from among the voters of the Panchayat's territory.",["1 only","2 only","2 and 4 only","3 and 4 only"],"c","U.P.P.C.S. (Mains) 2004","A Gram Pradhan is elected directly by all registered electors in the Panchayat electoral roll from among the voters of that Panchayat."],
+      [49,1,"Panchayati Raj system was introduced in Uttar Pradesh in the year",["1951","1956","1959","1948"],"*","U.P.P.C.S. (Spl.) (Mains) 2008","Following the U.P. Panchayat Raj Act, 1947, Panchayats were established in Uttar Pradesh on 15 August 1949; hence none of the options matched."],
+      [50,1,"Which of the following Panchayats in Uttar Pradesh is/are included in district planning?<br>(i) Nagar Panchayat &nbsp; (ii) Village Panchayat &nbsp; (iii) Regional Panchayat",["Only i","Only i and iii","Only ii and iii","i, ii and iii"],"d","U.P. P.C.S (Pre) 2016","Nagar Panchayat, Gram Panchayat, and Kshetra (Regional) Panchayat are all included in the District Planning Committee."],
+      [51,1,"Which of the following is the 71st district of Uttar Pradesh?",["Gautam Buddh Nagar","Kanshiram Nagar","Mahamaya Nagar","Sant Kabir Nagar"],"b","U.P.P.C.S. (Mains) 2008","Kanshiram Nagar (now Kasganj) was created in April 2008 as the 71st district of U.P. Today U.P. has 75 districts."],
+      [52,1,"Match List-I with List-II and select the correct answer by using the code given below the lists:"+tbl("List-I (District)","List-II (Headquarters)",[["A. Ambedkar Nagar","1. Akbarpur Mati"],["B. Kanpur Dehat","2. Naugarh"],["C. Jalaun","3. Akbarpur"],["D. Siddharth Nagar","4. Orai"]]),["A-3, B-4, C-2, D-1","A-1, B-2, C-4, D-3","A-4, B-1, C-3, D-2","A-3, B-1, C-4, D-2"],"d","U.P. Lower Sub. (Mains) 2013","Ambedkar Nagar — Akbarpur; Kanpur Dehat — Akbarpur Mati; Jalaun — Orai; Siddharth Nagar — Naugarh."],
+      [53,1,"Match List-I with List-II and select the correct answer from the code given below:"+tbl("List-I (District)","List-II (Headquarters)",[["A. Jalaun","1. Akbarpur"],["B. Kanpur Dehat","2. Naugarh"],["C. Sant Ravidas Nagar","3. Padrauna"],["D. Kushinagar","4. Orai"]]),["A-4, B-1, C-2, D-3","A-4, B-3, C-2, D-1","A-2, B-1, C-3, D-4","A-1, B-2, C-4, D-3"],"*","U.P.P.C.S (Pre) 2011","Sant Ravidas Nagar (Bhadohi) headquarters is Gyanpur (missing in List-II), while Jalaun is Orai, Kanpur Dehat is Akbarpur Mati, and Kushinagar is Padrauna."],
+      [54,1,"Match List-I with List-II and select the correct answer using the code given below the lists:"+tbl("List-I (District)","List-II (Headquarter)",[["A. Gautam Buddha Nagar","1. Amroha"],["B. Jyotiba Phule Nagar","2. Khalilabad"],["C. Sant Kabir Nagar","3. Naugarh"],["D. Siddhartha Nagar","4. Noida"]]),["A-1, B-3, C-2, D-4","A-2, B-1, C-4, D-3","A-4, B-2, C-3, D-1","A-4, B-1, C-2, D-3"],"*","U.P.P.C.S. (Mains) 2003","Gautam Buddha Nagar headquarters is Greater Noida (Noida given in option d); Amroha, Khalilabad, and Naugarh match B, C, and D."],
+      [55,1,"Presently Number of divisions and districts in Uttar Pradesh is",["17:70","18:71","18:70","17:71"],"*","U.P.P.C.S. (Spl.) (Pre) 2008","Currently Uttar Pradesh has 18 revenue divisions (newest: Aligarh) and 75 districts."],
+      [56,1,"'NOIDA' is located in which district of Uttar Pradesh?",["Gautam Buddha Nagar","Ghaziabad","Meerut","Shahjahanpur"],"a","U.P. RO/ARO (Pre)-2017","NOIDA (New Okhla Industrial Development Authority) is located in Gautam Buddha Nagar district."],
+
+      // --- CHAPTER 3: Economic Scenario (48 Qs: 57-104) ---
+      [57,2,"In U.P., which one of the following cities is not an export development centre?",["Agra","Allahabad","Khurja","Meerut"],"b","U.P. RO/ARO (Pre)-2017","Agra, Khurja, and Meerut are Export Promotion Centres, whereas Prayagraj (Allahabad) is not."],
+      [58,2,"The Contribution of Uttar Pradesh in the total exports of India in the year 2014-15 is -",["4 to 5 percent","5 to 6 percent","6 to 7 percent","7 to 8 percent"],"a","U.P. P.C.S. (Pre) 2016","In 2014-15, Uttar Pradesh's share in India's exports was ~4.5% (in 2024-25 it reached 5.65%, ranking 5th)."],
+      [59,2,"Consider the following statements with reference to Uttar Pradesh Budget, 2023-24:<br>1. The size of the Budget is Rs. 7,60,000 crore.<br>2. The Fiscal Deficit is estimated to be at Rs. 84,883.16 crore.",["Neither 1 nor 2","Only 1","Only 2","Both 1 and 2"],"c","U.P. R.O./A.R.O. (Pre) 2023","U.P. Budget 2023-24 size was Rs. 6,90,242.43 crore, while the fiscal deficit was Rs. 84,883.16 crore."],
+      [60,2,"With reference to Budget of Uttar Pradesh for the Financial Year 2020-21, which of the following statement(s) is/are true?<br>1. The size of the budget was Rs. 5,12,860.82 crores.<br>2. Certain new schemes were also included in this budget amounting to Rs. 10,967.84 crores.",["Neither 1 nor 2","Both 1 and 2","Only 2","Only 1"],"b","U.P. P.C.S. (Pre) 2022","Both statements regarding the 2020-21 U.P. Budget were accepted as true by UPPSC."],
+      [61,2,"What is the size of the Budget of Uttar Pradesh for 2018-19?",["Rs. 824384.53 crores","Rs. 428354.53 crores","Rs. 428384.52 crores","Rs. 824254.52 crores"],"c","U.P. R.O./A.R.O. (Pre) 2017","The U.P. Budget 2018-19 stood at Rs. 4,28,384.52 crore."],
+      [62,2,"Which website has been prepared to monitor the financial activities of the State of Uttar Pradesh?",["Arthashastra","Srishti","NIC","Koshvani"],"d","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","'Koshvani' is the treasury portal developed by the U.P. Finance Department and NIC Lucknow."],
+      [63,2,"What was the Fiscal Health Index of Uttar Pradesh in the year 2022-23?",["45.9","37.0","35.0","47.9"],"a","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","Per NITI Aayog's Fiscal Health Index 2025 report, U.P.'s FHI score in 2022-23 was 45.9 (7th rank)."],
+      [64,2,"In Uttar Pradesh, the contribution of agriculture in state domestic product in 2011-12 was approximately",["14.5%","24.5%","34.5%","44.5%"],"b","U.P.P.C.S. (Pre) 2014","In 2011-12 it was ~24.5% (in 2023-24 Quick Estimates, agriculture & allied sectors contribute 25.8% to GSVA)."],
+      [65,2,"The contribution of the primary sector in the SGDP of U.P. is",["19.0%","30.4%","34.9%","46.1%"],"*","U.P.P.C.S. (Mains) 2005","In 2002-03 it was 34.9%; in 2023-24 GSVA shares are Tertiary 46.9%, Primary 27.0%, Secondary 26.1%."],
+      [66,2,"Which of the following statements regarding regional imbalances in the industrial development of Uttar Pradesh are correct?<br>1. Industries are mostly centralised in western Uttar Pradesh.<br>2. 20% of the industrial unit of the state are in eastern Uttar Pradesh.<br>3. Bundelkhand is a most backward region in terms of industries.",["Only 1 and 2","Only 2 and 3","Only 1 and 3","All of the above"],"d","U.P.P.C.S. (Pre) 2004","All three statements accurately describe industrial disparities across Western U.P., Eastern U.P., and Bundelkhand."],
+      [67,2,"With reference to Western Uttar Pradesh, which of the following statements is/are correct?<br>1. Western region of U.P. is much more developed compared to other regions.<br>2. The region has witnessed the Green Revolution.",["Both 1 and 2","Only 1","Neither 1 nor 2","Only 2"],"a","U.P.P.C.S. (Pre) 2022","Western U.P. experienced the Green Revolution early and leads the state in agricultural and industrial growth."],
+      [68,2,"GIDA is -",["Ghaziabad Industrial Development Authority","Gorakhpur Industrial Development Authority","Gomti Industrial Development Authority","Ganga Industrial Development Authority"],"b","U.P.P.C.S. (Mains) 2014","GIDA stands for Gorakhpur Industrial Development Authority (established 30 Nov 1989)."],
+      [69,2,"Uttar Pradesh Industrial Development Corporation is established at",["Kanpur","Lucknow","Agra","Noida"],"a","U.P.P.C.S. (Mains) 2013","UPSIDC (now UPSIDA) is headquartered at Kanpur."],
+      [70,2,"In Uttar Pradesh which of the following assists entrepreneurs in setting-up of industries and enterprises?",["U.P. State Financial Corporation","U.P. State Industrial Development Authority","Department of Infrastructure and Industrial Development","Udyog Bandhu"],"d","U.P.R.O./A.R.O (Mains) 2016","Udyog Bandhu (now Invest UP) facilitates timely establishment of industrial units at district, divisional, and state levels."],
+      [71,2,"Which State Government has started the scheme 'Nivesh Mitra'?",["Maharashtra","Tamil Nadu","Uttar Pradesh","Madhya Pradesh"],"c","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","'Nivesh Mitra' is the single-window online clearance portal of the Government of Uttar Pradesh."],
+      [72,2,"Which one of the following is not a major upcoming investment project of Uttar Pradesh Industrial Development Corporation?",["Theme Park, Agra","Mega Food Park, Bareilly","Textile Park, Varanasi","Defence Park, Shahjahanpur"],"a","U.P. P.C.S. (Mains) 2017","Theme Park, Agra was not an upcoming UPSIDC investment project."],
+      [73,2,"U.P. State Tourism Development Corporation Limited was established in",["1974","1978","1984","1990"],"a","U.P.R.O./A.R.O. (Mains) 2013; U.P. Lower Sub. (Mains) 2015","UPSTDC was established in 1974."],
+      [74,2,"With reference to Uttar Pradesh Financial Corporation, which of the following statement/s is/are correct?<br>1. It provides financial assistance to small and medium industries.<br>2. It provides financial assistance to small and medium sector service units.",["Only 1 is correct","Only 2 is correct","Both 1 and 2 are correct","Neither 1 nor 2 is correct"],"a","U.P. P.C.S. (Mains) 2017","UPFC (est. 1954, HQ Kanpur) provides financial assistance to small and medium scale industries."],
+      [75,2,"Consider the following in relation to Single Window Clearance Department in U.P.:<br>1. Industrial Services &nbsp; 2. Industrial Acceptance &nbsp; 3. Industrial Approval &nbsp; 4. Industrial Solid Waste management",["1 is correct","1 and 2 are correct","1, 2 and 3 are correct","1, 2, 3 and 4 are correct"],"c","U.P. P.C.S. (Mains) 2017","Industrial services, acceptance, and approvals fall under the Single Window Clearance Department."],
+      [76,2,"In terms of employment, the largest industry of Uttar Pradesh is -",["Handloom Industry","Cotton Textile Industry","Sugar Industry","Cement Industry"],"a","U.P.P.C.S. (Mains) 2006","The handloom industry provides the highest industrial employment in Uttar Pradesh after agriculture."],
+      [77,2,"In Uttar Pradesh maximum percentage of workers are engaged in",["Agriculture field","Industry field","Service field","Industry and Service field"],"a","U.P.P.C.S. (Mains) 2012","Per Census 2011, 59.3% of total workers in U.P. are engaged in agriculture (30.3% agricultural labourers, 29.0% cultivators)."],
+      [78,2,"According to the Census 2011, which of the following statements about the worker of Uttar Pradesh is correct?",["U.P. has the maximum number of workers in all category","U.P. has 3.0 million workers in agriculture and household industries.","U.P. has 20 million population of workers","None of the above"],"a","U.P. Lower Sub. (Mains) 2012","Per Census 2011, Uttar Pradesh has the highest absolute number of workers across categories in India."],
+      [79,2,"Assertion (A): Uttar Pradesh shares 9.4% of country's Gross Domestic Product (GDP).<br>Reason (R): Uttar Pradesh shares 66% of the total exports of the country.",["Both (A) and (R) are true, and (R) is the correct explanation of (A)","Both (A) and (R) are true, but (R) is not a correct explanation of (A)","(A) is true, but (R) is false","(A) is false, but (R) is true"],"c","U.P.P.C.S. (Mains) 2009","U.P. contributed ~9.4% (now ~8.62%) to India's GDP, but never 66% of India's exports."],
+      [80,2,"Assertion (A): Uttar Pradesh, the most populous State of India, is economically a backward State.<br>Reason (R): There is a marked disparity in the development levels in different parts of the State.",["Both (A) and (R) are true, and (R) is the correct explanation of (A)","Both (A) and (R) are true, but (R) is not a correct explanation of (A)","(A) is true, but (R) is false","(A) is false, but (R) is true"],"b","U.P.P.C.S. (Mains) 2010","Both (A) and (R) are true, though regional disparity is not the sole explanation of overall economic backwardness."],
+      [81,2,"The largest share of 'Revenue Receipts' of U.P. Government comes from:",["Land Revenue","Commercial Trade Tax","The share of Union Excise Duty","Registration Fee"],"b","U.P.P.C.S. (Mains) 2003, 2004, 2005","Commercial/Trade Tax (now State GST) yields the largest share of U.P.'s own tax revenue receipts."],
+      [82,2,"About 55 percent of the total revenue receipts of the government of U.P. is contributed by",["Entertainment tax","Trade tax","Stamp duty","State excise duty"],"b","U.P.P.C.S. (Mains) 2002; U.P.R.O./A.R.O. (Pre) 2014","Trade tax contributed around 55% of U.P.'s tax revenue receipts during that period."],
+      [83,2,"Which trade zone of Uttar Pradesh tops in the collection of trade tax?",["Ghaziabad","Kanpur","Lucknow","Noida"],"c","U.P.P.C.S. (Mains) 2009; U.P.P.C.S. (Pre) 2005","Lucknow zone topped in trade tax collection at the time of the question."],
+      [84,2,"First 'Deendayal Handicraft Sankul' trade facilitation centre is located at",["Agra","Varanasi","Kanpur","Gorakhpur"],"b","U.P. RO/ARO 2017","Deen Dayal Hastkala Sankul (Trade Facilitation Centre & Craft Museum) is located in Varanasi."],
+      [85,2,"The share of indirect taxes in the total tax module in the year 2004-05 is approximately -",["74%","76%","78%","80%"],"b","U.P.P.C.S. (Pre) 2005","Indirect taxes accounted for ~76% of total tax revenue in 2004-05 (~85.19% of own tax revenue in 2025-26 BE)."],
+      [86,2,"During the last three years, the share of direct taxes in the total tax revenue of the Government of Uttar Pradesh has",["decreased","increased","fluctuated","remained unchanged"],"b","U.P.P.C.S. (Pre) 2005","The share of direct taxes increased during the reference period."],
+      [87,2,"Uttar Pradesh recorded the highest industrial growth rate during -",["5th Five Year Plan","6th Five Year Plan","10th Five Year Plan","11th Five Year Plan"],"c","U.P.P.C.S. (Mains) 2009","U.P. recorded its highest industrial growth rate of 10.8% during the 10th Five-Year Plan."],
+      [88,2,"In Uttar Pradesh, negative industrial development rate was in the -",["Fourth Plan","Sixth Plan","Ninth Plan","Eleventh Plan"],"c","U.P. Lower Sub. (Mains) 2013","During the 9th Five-Year Plan, U.P.'s industrial growth rate was negative (-0.9%)."],
+      [89,2,"For fast pace of industrialization to make investment and for generation of employment opportunities U.P. Government would set-up State's first data centre in",["Gautam Budh Nagar","Greater Noida","Ghaziabad","Ghazipur"],"b","U.P.R.O./A.R.O (Mains) 2016","Uttar Pradesh's first Data Centre Park was set up in Greater Noida."],
+      [90,2,"In U.P. Value Added Tax (VAT) was levied with effect from-",["1st April, 2007","1st January, 2008","1st January, 2009","1st April, 2008"],"b","U.P.P.C.S. (Mains) 2009","VAT came into effect in Uttar Pradesh on 1 January 2008."],
+      [91,2,"Which one of the following districts has the lowest number of rural households below the poverty line in Uttar Pradesh?",["Baghpat","Ghaziabad","Lucknow","Meerut"],"a","U.P.P.C.S. (Spl.) (Mains) 2004","Baghpat recorded the lowest absolute number of rural BPL households at the time of the survey."],
+      [92,2,"As per new housing policy specified by Uttar Pradesh government on 14 September, 2011, the beneficiaries will be people from economically weaker sections (EWS) having monthly income less than",["Rs. 5000","Rs. 6000","Rs. 7500","Rs. 10000"],"a","U.P. Lower Sub.(Pre) 2009","Under the September 2011 U.P. housing policy, EWS monthly income ceiling was Rs. 5,000 (later revised to Rs. 3 lakh annual income)."],
+      [93,2,"When was the 'Zero Poverty Campaign' started by the Uttar Pradesh Government?",["26 January, 2025","2 October, 2024","26 January, 2024","15 August, 2024"],"b","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","Chief Minister Yogi Adityanath launched the 'Zero Poverty Uttar Pradesh Campaign' on 2 October 2024."],
+      [94,2,"How many districts of Uttar Pradesh has been covered under the Aspirational District Programme run by NITI Aayog, up to June, 2021?",["4","6","8","10"],"c","U.P.P.C.S. (Pre) 2021","8 districts of U.P. (Sonbhadra, Fatehpur, Siddharthnagar, Chitrakoot, Chandauli, Balrampur, Bahraich, Shravasti) are covered."],
+      [95,2,"The contribution of Uttar Pradesh as compared to other states in India's total Gross Domestic Product in the financial year 2010-11 was",["Largest","Second largest","Third largest","Fourth largest"],"b","U.P.P.C.S. (Mains) 2010","In 2010-11, U.P. had the second-largest contribution to India's GDP after Maharashtra."],
+      [96,2,"Agricultural labour productivity is maximum in",["Eastern Uttar Pradesh","Bundelkhand","Central Uttar Pradesh","Western Uttar Pradesh"],"d","U.P.P.C.S. (Spl.) (Mains) 2004","Agricultural labour productivity is highest in Western Uttar Pradesh due to mechanization and irrigation, and lowest in Bundelkhand."],
+      [97,2,"Consider the following statements regarding the causes of low per capita income in Uttar Pradesh:<br>1. Rapidly increasing population &nbsp; 2. Lack of enterprise &nbsp; 3. Inadequate infrastructural facilities &nbsp; 4. Modernization of agriculture",["1, 2 and 4","1, 2 and 3","2, 3 and 4","1, 3 and 4"],"b","U.P.P.C.S. (Mains) 2005","Rapid population growth, lack of enterprise, and weak infrastructure cause low per capita income—not modernization of agriculture."],
+      [98,2,"Consider the following statements in the context of the economy of Uttar Pradesh:<br>1. Difference between per capita national income and per capita state income is continuously increasing.<br>2. The percentage of farmers in total workers is more in Uttar Pradesh than the whole country.<br>3. The number of registered factories per one lakh population is more in Uttar Pradesh than the whole country.",["Only 3 is correct","2 and 3 are correct","1 and 2 are correct","only 1 is correct"],"c","U.P.P.C.S. (Pre) 2004","Statements 1 and 2 are true; registered factories per lakh population are lower in U.P. than the national average."],
+      [99,2,"Assertion (A): The present government of Uttar Pradesh is focussing on the development of industries, basic infrastructure, energy production etc.<br>Reason (R): Heavy investment makes economic development accessible.",["Both (A) and (R) are correct and (R) is the correct explanation of (A).","Both (A) and (R) are correct but (R) is not the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true."],"a","U.P.P.C.S. (Pre) (Re-Exam) 2015","Both (A) and (R) are true and (R) correctly explains (A)."],
+      [100,2,"Select the places where Special Economic Zones are being set up in Uttar Pradesh.<br>1. Agra &nbsp; 2. Kanpur &nbsp; 3. Moradabad &nbsp; 4. Varanasi",["1 and 2","2 and 3","3 and 4","1 and 4"],"b","U.P.P.C.S. (Mains) 2005; U.P.P.C.S. (Pre) 2006","Kanpur and Moradabad were designated for SEZs at the time of the question."],
+      [101,2,"Potato export zone in Uttar Pradesh is located at -",["Agra","Allahabad","Fatehpur","Kanpur"],"a","U.P.R.O./A.R.O. (Spl.) (Pre) 2010","Agra is a major Potato Export Zone in Uttar Pradesh."],
+      [102,2,"In Uttar Pradesh, recognized Stock Exchange is at -",["Lucknow","Kanpur","Varanasi","Ghaziabad"],"b","U.P.P.C.S (Pre) 2010","The Uttar Pradesh Stock Exchange (est. 1982) is located in Kanpur."],
+      [103,2,"In the traditional industrial goods sector production in Uttar Pradesh, the maximum contribution (in terms of metric tonnes) is made by",["Cement","Cotton yarn","Sugar","Vanaspati"],"c","U.P.P.C.S. (Mains) 2002","Sugar makes the highest tonnage contribution in U.P.'s traditional industrial sector."],
+      [104,2,"Which of the following statement/s is/are correct?<br>I. The sugar industry was initially located in Uttar Pradesh.<br>II. The low yield of sugarcane, short crushing seasons, unsatisfactory location of industries created problems in producing sugar.",["Both I and II","Only II","Only I","Neither I nor II"],"a","U.P. R.O./A.R.O. (Pre) 2023","India's first modern sugar mill was established at Pratappur (Deoria, U.P.) in 1903, and lower yield/short crushing seasons pose challenges."],
+
+      // --- CHAPTER 4: Geographical Scenario (14 Qs: 105-118) ---
+      [105,3,"Which of the following state does not share boundary with Uttar Pradesh?",["Rajasthan","Punjab","Haryana","None of the above"],"b","U.P.P.C.S. (Mains) 2015","Uttar Pradesh does not border Punjab. It shares boundaries with 8 states and 1 UT (Delhi)."],
+      [106,3,"State boundary of Uttar Pradesh is common with how many States of India?",["6","7","8","9"],"c","U.P. P.C.S. (Mains) 2017","U.P. shares its boundary with 8 Indian States (Uttarakhand, Himachal Pradesh, Haryana, Rajasthan, M.P., Chhattisgarh, Jharkhand, Bihar) and 1 UT (Delhi)."],
+      [107,3,"Which one of the following is the eastern most town of Uttar Pradesh?",["Ballia","Azamgarh","Barabanki","Basti"],"a","U.P. R.O./A.R.O. (Pre) 2017","Ballia is the easternmost district/town of Uttar Pradesh."],
+      [108,3,"Which of the following districts of Uttar Pradesh shares its boundary with only one other district of Uttar Pradesh?<br>1. Lalitpur &nbsp; 2. Saharanpur &nbsp; 3. Sonbhadra",["Only 1 and 2","All 1, 2 and 3","Only 2 and 3","Only 1"],"d","U.P.P.C.S. (Pre) 2025","Lalitpur touches only Jhansi within U.P. Saharanpur touches Shamli & Muzaffarnagar; Sonbhadra touches Mirzapur & Chandauli."],
+      [109,3,"The boundary of which of the following districts is not touched by the boundary of Lucknow district?",["Ballia","Unnao","Hardoi","Barabanki"],"a","U.P.R.O./A.R.O. (Pre) 2014","Lucknow borders Barabanki, Unnao, Rae Bareli, Sitapur, and Hardoi—not Ballia."],
+      [110,3,"What is the correct descending order of the following districts of Uttar Pradesh in terms of their total geographical area?",["Varanasi, Baghpat, Sant Ravidas Nagar, Gautam Buddha Nagar","Sant Ravidas Nagar, Varanasi, Baghpat, Gautam Buddha Nagar","Gautam Buddha Nagar, Varanasi, Sant Ravidas Nagar, Baghpat","Varanasi, Gautam Buddha Nagar, Baghpat, Sant Ravidas Nagar"],"*","U.P.R.O./A.R.O. (Mains) 2013","Actual areas (sq km): Varanasi (1,535) > Baghpat (1,321) > Gautam Buddha Nagar (1,282) > Bhadohi/Sant Ravidas Nagar (1,015); hence marked (*)."],
+      [111,3,"The correct ascending order of following districts in terms of their geographical area is -",["Barabanki, Gautam Buddha Nagar, Mirzapur, Sonbhadra","Mirzapur, Sonbhadra, Barabanki, Gautam Buddha Nagar","Gautam Buddha Nagar, Barabanki, Mirzapur, Sonbhadra","Sonbhadra, Mirzapur, Gautam Buddha Nagar, Barabanki"],"c","U.P.P.C.S. (Mains) 2015","Ascending area (sq km): Gautam Buddha Nagar (1,282) < Barabanki (4,402) < Mirzapur (4,405) < Sonbhadra (6,905)."],
+      [112,3,"District having least area in Uttar Pradesh is -",["Sant Kabir Nagar","Gautam Buddha Nagar","Ambedkar Nagar","Kanpur City"],"b","U.P.P.C.S. (Pre) 2005","Among the four options, Gautam Buddha Nagar (1,282 sq km) is smallest (overall smallest in U.P. is Hapur at 660 sq km)."],
+      [113,3,"Which among the following districts of Uttar Pradesh is smallest in terms of area?",["Hamirpur","Hardoi","Hathras","Hapur"],"d","U.P.P.C.S. (Pre) 2021","Hapur (660 sq km) is the smallest district in Uttar Pradesh by area."],
+      [114,3,"Which of the following district has the largest area in Uttar Pradesh?",["Lakhimpur Khiri","Sonbhadra","Sitapur","Hardoi"],"a","U.P. R.O./A.R.O. (Pre) 2010; U.P.P.C.S. (Mains) 2005","Lakhimpur Kheri (7,680 sq km) is the largest district of Uttar Pradesh by area."],
+      [115,3,"Which of the following districts of Uttar Pradesh is the smallest in terms of area?",["Varanasi","Jaunpur","Allahabad","Ghazipur"],"a","U.P.P.C.S. (Mains) 2013","Among these four, Varanasi (1,535 sq km) has the smallest area."],
+      [116,3,"The current sequence of the following districts of Uttar Pradesh from North to South is",["Sant Kabir Nagar, Ambedkar Nagar, Siddharth Nagar, Sant Ravidas Nagar","Siddharth Nagar, Sant Kabir Nagar, Ambedkar Nagar, Sant Ravidas Nagar","Ambedkar Nagar, Siddharth Nagar, Sant Ravidas Nagar, Sant Kabir Nagar","Sant Ravidas Nagar, Siddharth Nagar, Sant Kabir Nagar, Ambedkar Nagar"],"b","U.P.P.C.S. (Mains) 2010","North-to-South order: Siddharth Nagar → Sant Kabir Nagar → Ambedkar Nagar → Sant Ravidas Nagar (Bhadohi)."],
+      [117,3,"Which one of the following districts does not form border with Allahabad district ?",["Chitrakoot","Jaunpur","Sant Ravidas Nagar","Sonbhadra"],"d","U.P.P.C.S. (Mains) 2006","Mirzapur lies between Prayagraj (Allahabad) and Sonbhadra, so Sonbhadra does not touch Prayagraj."],
+      [118,3,"In which of the following regions of U.P., Anna Pratha is curse for its agriculture and forestry development?",["East U.P.","Bundelkhand region of U.P.","Central U.P.","Western U.P."],"b","U.P.B.E.O. (Pre) 2019","'Anna Pratha' (stray cattle damaging standing crops and saplings) is a major agricultural menace in Bundelkhand."],
+
+      // --- CHAPTER 5: Climate and Forest (7 Qs: 119-125) ---
+      [119,4,"With reference to Uttar Pradesh, which of the following statement/s is/are correct?<br>1. Uttar Pradesh is divided into 9 economic regions.<br>2. Uttar Pradesh has 11 agro-climatic zones.",["Only I","Only 2","Both 1 and 2","Neither 1 nor 2"],"d","U.P.R.O./A.R.O. (Pre) 2023","Uttar Pradesh has 4 economic regions and 9 agro-climatic zones; hence both statements are false."],
+      [120,4,"How many agro-climatic zones are found in Uttar Pradesh?",["3","6","9","12"],"c","U.P.P.C.S. (Pre) 2006, 2014, 2017","Uttar Pradesh is divided into 9 agro-climatic zones."],
+      [121,4,"Consider the following statements with reference to Upper Gangetic agro-climatic region:<br>1. This region encompasses central and western Uttar Pradesh.<br>2. This region has more than 130% irrigation intensity and 140% cropping intensity.",["Both 1 and 2","Neither 1 nor 2","Only 1","Only 2"],"a","U.P.P.C.S. (Pre) 2024","The Upper Gangetic Plain encompasses central & western U.P. with ~131% irrigation intensity and ~142% cropping intensity."],
+      [122,4,"Which agro-climatic zone in Uttar Pradesh is most vulnerable to climate change impacts, particularly in agriculture ?",["Western Plain Zone","Bundelkhand Zone","Eastern Plain Zone","Central Plain Zone"],"b","U.P. R.O./A.R.O. (Pre) (Re-Exam) 2023","Bundelkhand Zone is the most climate-vulnerable agro-climatic region in U.P. due to droughts and low adaptive capacity."],
+      [123,4,"At present, the forest area in Uttar Pradesh is only",["2.56%","4.46%","9.50%","11.60%"],"b","U.P.P.C.S. (Mains) 2002, 2005","At the time of the exam it was 4.46% (per ISFR 2023, forest cover is 6.24% and recorded forest area is 7.24%)."],
+      [124,4,"Consider the following statements with reference to Uttar Pradesh :<br>1. Forests constitute about 12.8% of the total geographical area of the state.<br>2. The districts of Jaunpur, Ghazipur and Ballia have no forest land.",["Neither 1 nor 2","Both 1 and 2","Only 2","Only 1"],"a","U.P.P.S.C. (Pre) 2023","Per ISFR 2023, forest cover is 6.24% (9.96% with tree cover), and every district in U.P. has some forest area (minimum in Bhadohi)."],
+      [125,4,"According to the India State of Forest Report, 2023, in which of the following districts of Uttar Pradesh is more than 20 percent of their total area under forest?<br>1. Bahraich &nbsp; 2. Shravasti &nbsp; 3. Chandauli",["1 and 2","Only 3","2 and 3","Only 1"],"c","U.P.P.C.S. (Pre) 2025","Only Sonbhadra (34.87%), Chandauli (21.63%), and Shravasti (20.95%) exceed 20% forest cover; Bahraich has 10.15%."],
+
+      // --- CHAPTER 6: Population and Urbanisation (49 Qs: 126-174) ---
+      [126,5,"In terms of area what is the rank of Uttar Pradesh among Indian states?",["First","Second","Third","Fourth"],"d","U.P. R.O./A.R.O. (Pre) 2016","Uttar Pradesh (2,40,928 sq km) ranks 4th in area after Rajasthan, Madhya Pradesh, and Maharashtra."],
+      [127,5,"As per census 2011 which of the following facts in the context of Uttar Pradesh is not correctly matched?",["Percentage of population in U.P. to country — 18.5%","Population density per square km — 829","Percentage growth in decade 2001-11 — 20.23%","Women literacy — 57.18%"],"a","U.P. R.O./A.R.O. (Pre) 2016","U.P.'s population is 16.50% of India's total population per Census 2011, not 18.5%."],
+      [128,5,"Based on the provisional figures of the Census 2011 consider the following statements about Uttar Pradesh:<br>I. It is the fourth largest State of India in the area.<br>II. It contributes 16.5 percent of the country's population.<br>III. Its sex ratio is higher than the national average.<br>IV. Its literacy rate is lower than the national average.",["I and II","II and III","II and IV","III and IV"],"c","U.P.P.C.S. (Mains) 2010","U.P. holds 16.5% of India's population and its literacy (67.7%) is below the national average (73.0%); its sex ratio (912) is also below national average (943)."],
+      [129,5,"As per Census 2011, what is the percentage of the population in Uttar Pradesh to the population of India?",["14.2","15.5","16.16","18.2"],"c","U.P.P.C.S. (Pre) (Re-Exam) 2015","U.P. accounts for 16.50% of India's population (16.16% was the closest printed option)."],
+      [130,5,"Which of the following statements as per the provisional data of census 2011 is not correct for Uttar Pradesh?",["Here 16.5% of the country's population resides.","Here maximum childrens of the country are found.","Its decadal growth rate is 18.5 percent.","Its sex ratio is 908."],"c","U.P.P.C.S. (Pre) 2011","Provisional decadal growth rate was 20.09% (final 20.23%), not 18.5%."],
+      [131,5,"As per 2011 Census, the literacy rate in Uttar Pradesh from 2001 to 2011, rose up to",["11.45%","12.45%","13.45%","14.45%"],"a","U.P. R.O./A.R.O. 2017","U.P.'s literacy rate rose by 11.42 percentage points from 56.3% (2001) to 67.7% (2011)."],
+      [132,5,"The literacy rate in Uttar Pradesh as per 2001 Census was",["higher than average literacy rate of India","higher than Rajasthan","lower than Odisha","lower than Bihar"],"c","U.P.R.O./A.R.O. (Mains) 2013","In 2001, U.P.'s literacy (56.3%) was lower than Odisha (63.1%) and Rajasthan (60.4%), and higher than Bihar (47.0%)."],
+      [133,5,"According to census 2001, male literacy rate of Uttar Pradesh is-",["60.32","76.46","76.80","70.23"],"d","U.P.P.C.S. (Mains) 2008","Per Census 2001 it was ~70.23% (per Census 2011, U.P. male literacy is 77.3% and female literacy is 57.2%)."],
+      [134,5,"Assertion (A): Literacy rate has constantly increased in Uttar Pradesh.<br>Reason (R): Growth in female literacy rate has not been in accordance pace with growth rate in the male.",["Both (A) and (R) are true and (R) is the correct explanation of (A).","Both (A) and (R) are true but (R) is not the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true."],"b","U.P. R.O./A.R.O. (Mains) 2010","Both statements are true, though (R) does not explain (A)."],
+      [135,5,"The district with highest literacy percentage in Uttar Pradesh is -",["Auraiya","Allahabad","Kanpur Nagar","Varanasi"],"c","U.P.P.C.S. (Pre) 2008","Per Census 2001 it was Kanpur Nagar; per Census 2011, Gautam Buddha Nagar (80.1%) is #1 followed by Kanpur Nagar (79.7%)."],
+      [136,5,"As per Census of India 2011, which among the following districts of Uttar Pradesh has the highest literacy rate?",["Allahabad","Varanasi","Bareilly","Ghaziabad"],"d","U.P. R.O./A.R.O. (Pre) 2017","Among these four districts, Ghaziabad (78.1%) has the highest literacy rate."],
+      [137,5,"The lowest literacy rate in Uttar Pradesh was recorded in which of the following districts as per Census 2011?",["Mainpuri","Bahraich","Badaun","Shravasti"],"d","U.P.P.S.C. (R.I.) 2014","Shravasti (46.7%) recorded the lowest literacy rate in Uttar Pradesh in Census 2011."],
+      [138,5,"Which one of the following pairs is not correctly matched? (District — Female Literacy Rate 2001)",["Kanpur Nagar — 72.50%","Lucknow — 61.22%","Ghaziabad — 60.69%","Etawah — 58.49%"],"*","U.P.P.C.S. (Mains) 2005","Per Census 2011, female literacy in Kanpur Nagar, Lucknow, Ghaziabad, and Etawah is 75.1%, 71.5%, 69.8%, and 69.6% respectively."],
+      [139,5,"Which of the following districts of Uttar Pradesh has the lowest female literacy rate as per 2011 census?",["Rampur","Balrampur","Shravasti","Bahraich"],"c","U.P. P.C.S. (Pre) 2018","Shravasti (34.8%) has the lowest female literacy rate in U.P., while Kanpur Nagar (75.1%) has the highest."],
+      [140,5,"The growth rate of population in U.P. out-excelled the national growth rate during -",["1941-51","1951-61","1961-71","1971-81"],"d","U.P.P.C.S. (Mains) 2009","Since 1971–81 (when U.P. grew 25.39% vs India's 24.66%), U.P.'s decadal growth rate has exceeded the national rate."],
+      [141,5,"The decadal growth rate of population in U.P. was the highest during -",["1961-71","1971-81","1981-91","1991-2001"],"d","U.P.P.C.S. (Mains) 2005","U.P.'s highest decadal population growth rate was 25.85% during 1991–2001."],
+      [142,5,"In the period of 2001-11, decadal population growth rate of Uttar Pradesh has been",["20.46%","20.09%","22.19%","18.69%"],"*","U.P. Lower Sub. (Pre) 2009","Provisional Census 2011 figure was 20.09% and the final figure was 20.23%."],
+      [143,5,"According to the census 2001, female-male population ratio in Uttar Pradesh was",["878 female per thousand male","898 female per thousand male","918 female per thousand male","928 female per thousand male"],"b","U.P. R.O./A.R.O. (Pre) 2010","U.P.'s sex ratio was 898 in 2001 and improved to 912 in Census 2011."],
+      [144,5,"In Uttar Pradesh, sex ratio discrimination decreased maximum in",["1961-71","1971-81","1981-91","1991-2001"],"d","U.P.P.S.C. (GIC) 2010","Between 1991 and 2001, U.P.'s sex ratio improved by 19 points (from 879 to 898)."],
+      [145,5,"As per census 2001, the district having highest sex ratio in Uttar Pradesh, is -",["Azamgarh","Deoria","Jaunpur","Pratapgarh"],"a","U.P.P.C.S. (Pre) 2007","In 2001 it was Azamgarh (1020); in Census 2011, Jaunpur (1024) has the highest sex ratio followed by Azamgarh (1019)."],
+      [146,5,"As per the final data of census 2011, the number of girl child per thousand boy child in Uttar Pradesh is-",["933","899","916","892"],"*","U.P. Lower Sub. (Pre) 2009","Provisional child sex ratio (0–6 yrs) was 899 and the final Census 2011 figure is 902."],
+      [147,5,"As per census 2001 which of the following statement regarding Uttar Pradesh is not correct?",["The rural population is 79.21% of the total population of State.","The male literacy rate is 68.8 percent","It ranks twelfth (12th) in terms of population density in India.","The district with the least population is Mahoba."],"c","U.P. R.O./A.R.O. (Pre) 2010","Uttar Pradesh ranked 9th (not 12th) among Indian states in population density in both 2001 and 2011."],
+      [148,5,"As per census 2001, consider the following statements regarding Uttar Pradesh -<br>1. The population of the Scheduled Caste/tribe is 21.1 percent<br>2. The male literacy rate is 69.9 percent.<br>3. The district with maximum population density is Lucknow<br>4. The urban population is 20.8 percent.",["Only 1 and 3","Only 2 and 3","Only 2 and 4","Only 1 and 4"],"d","U.P.P.S.C. (GIC) 2010","In Census 2001, SC population was 21.1% and urban population was 20.8% (in 2011: SC 20.7%, urban 22.3%)."],
+      [149,5,"With reference to the 'Uttar Pradesh Population Control, Stabilization and Welfare' Bill, 2021 which of the following(s) is/are correct?<br>1. This Bill aims to bring the birth rate down to 2.1 per thousands population by 2026.<br>2. At present, the fertility rate in the State is 2.7 per thousand.",["Only 1","Only 2","Both 1 and 2","Neither 1 nor 2"],"d","U.P.P.C.S. (Pre) 2021","The Bill targets Total Fertility Rate (TFR per woman, not birth rate per thousand) to 2.1 by 2026 and 1.9 by 2030."],
+      [150,5,"No. of cities in U.P. which are covered under the 'Smart City' Scheme",["10","12","15","18"],"a","U.P.P.C.S. (Pre) 2020","10 cities of U.P. are selected under the Central Smart Cities Mission."],
+      [151,5,"Which of the following cities of Uttar Pradesh is/are covered under the 'Heritage City Development and Augmentation Yojana (HRIDAY)'?<br>1. Varanasi &nbsp; 2. Mathura &nbsp; 3. Prayagraj &nbsp; 4. Ayodhya",["1 Only","3 Only","1 and 2","1, 2, 3 and 4"],"c","U.P.P.C.S. (Pre) 2020","Varanasi and Mathura from Uttar Pradesh are covered under HRIDAY."],
+      [152,5,"The correct sequence of the following Million Cities of U.P in terms of their population (2001) is-",["Kanpur, Lucknow, Varanasi and Agra","Kanpur, Lucknow, Agra and Varanasi","Lucknow, Kanpur, Agra and Varanasi","Lucknow, Kanpur, Varanasi and Agra"],"b","U.P.P.C.S. (Spl.) (Mains) 2004; U.P.P.C.S. (Pre) 2009","Descending order (2001 & 2011 UA): Kanpur > Lucknow > Agra > Varanasi."],
+      [153,5,"Kanpur and Lucknow cities of U.P. became million cities as per the census of India in the year",["1951 and 1961 respectively","1961 and 1971 respectively","1971 and 1981 respectively","1981 and 1991 respectively"],"c","U.P.P.C.S. (Pre) 2020","Kanpur crossed 1 million population in Census 1971 and Lucknow in Census 1981."],
+      [154,5,"According to Census 2011 in which of the following districts of U.P. the number of people living in Rural Areas is maximum?",["Allahabad","Varanasi","Hamirpur","Unnao"],"a","U.P.P.C.S. (Mains) 2014","Prayagraj (Allahabad) has the largest rural population (44,81,518) in Uttar Pradesh."],
+      [155,5,"As per the census 2011, the percentage of the female population in Uttar Pradesh to its total population is about -",["50%","48%","45%","51%"],"b","U.P.P.C.S. (Main) 2013","Females constitute 47.71% (~48%) of Uttar Pradesh's total population per Census 2011."],
+      [156,5,"As per the provisional figures of census 2011 which of the following statement is not correct for Uttar Pradesh?",["less than 25% of the population in Uttar Pradesh lives in Urban areas","Uttar Pradesh is the most urban populated state of India","Allahabad is the most populated district of Uttar Pradesh.","'Kawal Nagar' comes in the category of cities having more than 10 lakh population."],"b","U.P.R.O./A.R.O. (Spl.) (Pre) 2010","Maharashtra (not Uttar Pradesh) has the largest urban population in India."],
+      [157,5,"Which of the following statement is incorrect for the year 2013?",["The birth rate (per thousand population) in Uttar Pradesh was less than birth rate of India.","The birth rate (per thousand population) in Uttar Pradesh was more than birth rate of India.","The birth rate in Uttar Pradesh was more than 25.","The birth rate in Uttar Pradesh was less than 30."],"a","U.P.R.O./A.R.O. (Pre) 2014","U.P.'s birth rate (27.2 per thousand) was higher than India's birth rate (21.4)."],
+      [158,5,"The population of Uttar Pradesh out exceeds that of -<br>1. Bangladesh &nbsp; 2. Indonesia &nbsp; 3. Japan &nbsp; 4. Pakistan",["1 and 2","2 and 3","1, 2 and 3","1, 3 and 4"],"d","U.P.P.S.C. (GIC) 2010","Per Census 2011, U.P.'s population (~19.98 crore) exceeded Bangladesh, Japan, and Pakistan, and was just behind Indonesia."],
+      [159,5,"The population of Uttar Pradesh out exceeds that of -<br>1. Brazil &nbsp; 2. Indonesia &nbsp; 3. Japan &nbsp; 4. Russia",["1 and 2","1 and 3","2 and 3","3 and 4"],"*","U.P.P.C.S. (Mains) 2009","In 2001 U.P. exceeded Japan & Russia (d); by Census 2011 it exceeded Brazil, Japan, and Russia."],
+      [160,5,"The objective of population policy of Uttar Pradesh is to increase the marriage age of females to 19.5 years, by the year -",["2045","2026","2010","2016"],"d","U.P.P.S.C. (GIC) 2010","The U.P. Population Policy 2000 targeted raising female marriage age to 19.5 years by 2016."],
+      [161,5,"The main objective of the population policy of U.P. announced in the year 2000, is to bring the total fertility rate to 2.1 by the year -",["2005","2010","2016","2020"],"c","U.P.P.C.S. (Mains) 2002","The 2000 policy aimed for TFR 2.1 by 2016 (U.P. Population Policy 2021–30 targets TFR 2.1 by 2026 and 1.9 by 2030)."],
+      [162,5,"As per 2001 Census, the most densely populated and the least densely populated districts of U.P. are respectively",["Allahabad and Mahoba","Ghaziabad and Bagpat","Kanpur Nagar and Sonbhadra","Varanasi and Lalitpur"],"d","U.P.P.C.S. (Mains) 2005","In 2001 it was Varanasi & Lalitpur; in Census 2011, highest density is Ghaziabad (3971) and lowest is Lalitpur (242)."],
+      [163,5,"In Uttar Pradesh, the largest concentration of population is found in",["Agra district","Allahabad district","Azamgarh district","Kanpur Nagar district"],"d","U.P.P.C.S. (Pre) 2005","Among these four options, Kanpur Nagar (1452/sq km) has the highest population density."],
+      [164,5,"According to the provisional figures of the Census 2011 arrange the following districts of Uttar Pradesh in descending order of their population size:<br>1. Allahabad &nbsp; 2. Azamgarh &nbsp; 3. Ghaziabad &nbsp; 4. Lucknow",["1, 3, 2, 4","1, 4, 3, 2","2, 3, 1, 4","4, 1, 2, 3"],"a","U.P.P.C.S (Pre) 2011","Descending population order: Prayagraj (Allahabad) > Ghaziabad > Azamgarh > Lucknow."],
+      [165,5,"According to the provisional figures of Census 2011, which one of the following districts of U.P. has the lowest population?",["Chitrakut","Mahoba","Hamirpur","Shravasti"],"b","U.P.P.C.S. (Mains) 2011; U.P. Lower Sub. (Mains) 2015","Mahoba (8,75,958) has the lowest total population in Uttar Pradesh."],
+      [166,5,"Arrange the following districts of Uttar Pradesh in descending order of population (2001):<br>1. Allahabad &nbsp; 2. Gorakhpur &nbsp; 3. Lucknow &nbsp; 4. Mathura",["1, 3, 2, 4","3, 1, 4, 2","1, 2, 3, 4","4, 1, 2, 3"],"c","U.P.P.C.S. (Mains) 2009","In Census 2001 the order was Allahabad, Gorakhpur, Lucknow, Mathura (in 2011: Prayagraj, Lucknow, Gorakhpur, Mathura)."],
+      [167,5,"Which one of the following constitutes the third largest religious community in Uttar Pradesh ?",["Buddhist","Christian","Jains","Sikhs"],"d","U.P.P.C.S. (Mains) 2002, 2004","Per Census 2011: Hindus (1st), Muslims (2nd), Sikhs (3rd, 6.43 lakh), Buddhists (4th), Christians (5th), Jains (6th)."],
+      [168,5,"The procedures for the first phase of 15th Census in Uttar Pradesh were to be held in the dates -",["From April 1 to 15 May, 2010","From 1 May to 15 June, 2010","From 26 April to 10 June, 2010","From 16 May to 30 June, 2010"],"d","U.P.P.C.S. (Spl.) (Mains) 2008","In U.P., the first phase (houselisting) of Census 2011 was conducted from 16 May to 30 June 2010."],
+      [169,5,"As per the Census 2001, arrange the following 4 districts of Uttar Pradesh in descending order of their schedule tribe population:<br>1. Shravasti &nbsp; 2. Balrampur &nbsp; 3. Bahraich &nbsp; 4. Khiri",["1, 2, 3 and 4","4, 3, 2 and 1","4, 2, 3 and 1","2, 4, 1 and 3"],"c","U.P.P.C.S. (Pre) 2008","ST population order (2001 & 2011): Kheri (53,375) > Balrampur (24,887) > Bahraich (11,159) > Shravasti (5,534)."],
+      [170,5,"In Uttar Pradesh, which one of the following districts has the largest population of Tribes?",["Sonbhadra","Mirzapur","Khiri","Bijnore"],"a","U.P.P.C.S (Pre) 2010","Sonbhadra (3,85,018; 20.7%) has the largest Scheduled Tribe population in U.P."],
+      [171,5,"Male life expectancy in Uttar Pradesh is -",["63.5 year","60 year","58.5 year","57 year"],"b","U.P.P.C.S. (Pre) 2007","In 2002–06 male life expectancy was 60.1 years (in 2015–19 data: male 65.0 years, female 66.2 years, average 65.6 years)."],
+      [172,5,"Consider the following cities of Uttar Pradesh and arrange them in descending order in terms of their population.<br>I. Ghaziabad &nbsp; II. Kanpur &nbsp; III. Agra &nbsp; IV. Lucknow",["II, I, IV, III","I, II, III, IV","III, II, I, IV","II, IV, I, III"],"d","U.P.P.C.S. (Pre) 2022","Per Census 2011 UA population: Kanpur > Lucknow > Ghaziabad > Agra."],
+      [173,5,"Assertion (A): Uttar Pradesh is essentially a rural State.<br>Reason (R): Only 20.70% of its population lives in towns.",["Both (A) and (R) are true, and (R) is the correct explanation of (A)","Both (A) and (R) are true, but (R) is not a correct explanation of (A)","(A) is true, but (R) is false","(A) is false, but (R) is true"],"a","U.P.P.C.S. (Mains) 2005","Per Census 2001, 79.22% lived in rural areas and 20.78% in urban areas (in 2011: 77.7% rural, 22.3% urban)."],
+      [174,5,"Consider the following statements regarding Uttar Pradesh:<br>1. The geographical area of Uttar Pradesh is approximately 2,41,000 square km.<br>2. Sex ratio as per census 2001 of U.P. was 933.<br>3. There are 17 revenue divisions in Uttar Pradesh.<br>4. Literacy percentage in Uttar Pradesh as per census 2001 was 60.1.",["Only 1 and 2","Only 1 and 3","Only 3 and 4","Only 2 and 3"],"b","U.P.P.C.S. (Pre) 2006","U.P.'s area is 2,40,928 sq km (~2.41 lakh sq km) and it had 17 divisions at that time (currently 18 divisions)."],
+
+      // --- CHAPTER 7: Wildlife & Bird Sanctuaries (9 Qs: 175-183) ---
+      [175,6,"Dudhwa national park is situated in which district?",["Lakhimpur Kheri","Sitapur","Bahraich","Pilibhit"],"a","U.P. U.D.A./L.D.A. (Pre) 2006","Dudhwa National Park (490.29 sq km, notified 1977) is located in Lakhimpur Kheri district."],
+      [176,6,"The largest Wild-Life Sanctuary of Uttar Pradesh is -",["Chandra Prabha","Kishanpur","Hastinapur","Ranipur"],"c","U.P.P.C.S. (Spl.) (Mains) 2004","Hastinapur Wildlife Sanctuary (established 1986) is the largest wildlife sanctuary in Uttar Pradesh."],
+      [177,6,"Chandraprabha Wildlife Sanctuary is situated in which district of Uttar Pradesh?",["Sonbhadra","Bahraich","Lakhimpur Kheri","Chandauli"],"d","U.P.P.C.S. (Pre) 2023","Chandraprabha Wildlife Sanctuary (established 1957) is located in Chandauli district."],
+      [178,6,"In Uttar Pradesh, a 'Lion Safari' is being established in",["Balrampur","Etawah","Maharajganj","Pilibhit"],"b","U.P.P.C.S. (Pre) 2013; U.P.R.O./A.R.O. (Pre) 2013","Etawah Safari Park (Asiatic Lion Breeding Centre & Lion Safari) is located in Etawah."],
+      [179,6,"Which of the following sanctuary is not correctly matched? (Bird sanctuary — Place)",["Samaspur — Raebareli","Nawabganj — Allahabad","Bakhira — Sant Kabir Nagar","Sandi — Hardoi"],"b","U.P. R.O./A.R.O. (Pre) 2016","Nawabganj (Shaheed Chandrashekhar Azad) Bird Sanctuary is located in Unnao district, not Allahabad."],
+      [180,6,"Which one of the following is correctly matched ?",["Bakhira Wildlife Sanctuary: Unnao","Okhla Wildlife Sanctuary: Lalitpur","Sandi Wildlife Sanctuary: Hardoi","Mahavir Swami Wildlife Sanctuary: Basti"],"c","U.P.P.C.S. (Pre) 2014","Sandi is in Hardoi; Bakhira is in Sant Kabir Nagar; Okhla is in Gautam Buddha Nagar; Mahavir Swami is in Lalitpur."],
+      [181,6,"Suraha Tal bird sanctuary is located in the district of",["Azamgarh","Ballia","Hardoi","Pratapgarh"],"b","U.P.P.C.S. (Spl.) (Mains) 2004","Suraha Tal (Jai Prakash Narayan) Bird Sanctuary is located in Ballia district."],
+      [182,6,"Match List-I with List-II and select the correct answer from codes given below:"+tbl("List-I","List-II",[["A. Nawabganj Bird Sanctuary","1. Gonda"],["B. Okhla Bird Sanctuary","2. Unnao"],["C. Samaspur Bird Sanctuary","3. Ghaziabad"],["D. Parvati Arga Bird Sanctuary","4. Raebareli"]]),["A-2, B-4, C-3, D-1","A-2, B-3, C-4, D-1","A-4, B-3, C-1, D-2","A-3, B-4, C-2, D-1"],"*","U.P.U.D.A./L.D.A. (Pre) 2001","Nawabganj — Unnao; Okhla — Gautam Buddha Nagar (originally Ghaziabad, so b matched at exam time); Samaspur — Rae Bareli; Parvati Arga — Gonda."],
+      [183,6,"Which of the following Ramsar wetland sites is/are not located in Uttar Pradesh?<br>1. Sarsai Nawar Jheel &nbsp; 2. Samaspur Bird Sanctuary &nbsp; 3. Rudrasagar Lake &nbsp; 4. Sultanpur National Park",["1 and 3","3 and 4","2 and 3","1 and 2"],"b","U.P.P.C.S. (Pre) 2025","Rudrasagar Lake is in Tripura and Sultanpur National Park is in Haryana; Sarsai Nawar (Etawah) and Samaspur (Rae Bareli) are in U.P."],
+
+      // --- CHAPTER 8: Mineral Resources (7 Qs: 184-190) ---
+      [184,7,"When was the first mineral policy declared in the state of Uttar Pradesh?",["29 December, 1999","29 December, 1996","29 December, 1997","29 December, 1998"],"d","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","Uttar Pradesh's first Mineral Policy was declared on 29 December 1998."],
+      [185,7,"Which one of the following minerals is not found in Uttar Pradesh ?",["Limestone","Mica","Bauxite","Gypsum"],"b","U.P.P.C.S. (Pre) 2014","Mica is not found in Uttar Pradesh."],
+      [186,7,"Match List-I with List-II and select the correct answer by using the code given below the lists:"+tbl("List-I (Districts)","List-II (Minerals)",[["A. Sonbhadra","1. Silica Sand"],["B. Lalitpur","2. Limestone"],["C. Allahabad","3. Copper"]]),["A-1, B-2, C-3","A-3, B-2, C-1","A-2, B-3, C-1","A-1, B-3, C-2"],"c","U.P.P.C.S. (Spl.) (Mains) 2008","Sonbhadra — Limestone; Lalitpur — Copper (Sonrai); Allahabad (Prayagraj) — Silica Sand."],
+      [187,7,"Match List-I with List-II and select the correct answer from the code given below the lists:"+tbl("List-I","List-II",[["A. Sonbhadra","1. Non-plastic fire clay"],["B. Allahabad","2. Copper"],["C. Lalitpur","3. Silica Sand"],["D. Mirzapur","4. Limestone"]]),["A-1, B-2, C-3, D-4","A-4, B-3, C-2, D-1","A-4, B-3, C-1, D-2","A-2, B-1, C-4, D-3"],"b","U.P.P.C.S (Mains) 2017","Sonbhadra — Limestone; Allahabad — Silica Sand; Lalitpur — Copper; Mirzapur — Non-plastic fire clay."],
+      [188,7,"Main minerals found in Uttar Pradesh are",["Copper and Graphite","Limestone and Dolomite","Rock phosphate and Dolomite","None of the above"],"b","U.P.R.O./A.R.O. (Pre) 2010","Limestone (Sonbhadra) and Dolomite (Banda, Sonbhadra) are the principal minerals found in Uttar Pradesh."],
+      [189,7,"In Uttar Pradesh, coal deposits are found in:",["Vindhya Region","Singrauli Region","Bundelkhand Region","All of the above"],"b","U.P.P.C.S. (Mains) 2007","Coal reserves in Uttar Pradesh are located in the Singrauli coalfield of Sonbhadra district."],
+      [190,7,"Which one of the following is not correctly matched ?",["Coal — Sonbhadra","Sandstone — Mirzapur","Silica sand — Allahabad","Uranium — Jhansi"],"d","U.P.P.C.S. (Spl.) (Mains) 2004","Limited Uranium deposits in U.P. are located in Lalitpur district, not Jhansi."],
+
+      // --- CHAPTER 9: Agriculture, Soil and Crops (36 Qs: 191-226) ---
+      [191,8,"Assertion (A): Uttar Pradesh is essentially an agrarian State.<br>Reason (R): 66.03 percent of its main workers are engaged in agriculture.",["Both (A) and (R) are true and (R) is the correct explanation of (A)","Both (A) and (R) are true but (R) is not a correct explanation of (A)","(A) is true but (R) is false","(A) is false but (R) is true"],"c","U.P.P.C.S. (Spl.) (Mains) 2004","U.P. is agrarian, and per Census 2011 agricultural workers constitute 59.3% (not 66.03%) of total workers."],
+      [192,8,"In which year 'Kisan Samridhi Aayog' was established in Uttar Pradesh?",["2016","2017","2018","2019"],"b","U.P.R.O./A.R.O (Re-Exam) (Pre) 2016; R.O./A.R.O. (Mains) 2021","Krishak Samriddhi Aayog was constituted in November 2017 to double farmers' income."],
+      [193,8,"When was the 'Kisan Mitra Yojana' started in Uttar Pradesh?",["18 June, 2010","18 August, 2001","18 June, 2001","18 August, 2010"],"c","U.P. R.O./A.R.O. (Pre) (Re-Exam) 2023; U.P.P.C.S. (Pre) 2005","Kisan Mitra Yojana was launched on 18 June 2001."],
+      [194,8,"Uttar Pradesh Council of Agricultural Research is located at which of the following place?",["Lucknow","Meerut","Gorakhpur","None of the above"],"a","U.P.R.O./A.R.O (Mains) 2021","U.P. Council of Agricultural Research (UPCAR, est. 1989) is located in Lucknow."],
+      [195,8,"'Uttar Pradesh Diversified Agriculture Support Project' (UP DASP) was sponsored in Uttar Pradesh by-",["Government of Uttar Pradesh","Central Government","World Bank","None of the above"],"c","U.P.R.O./A.R.O (Mains) 2021","UP DASP Phase-I (1998–2004) was sponsored by the World Bank."],
+      [196,8,"In which year was the Uttar Pradesh State Organic Certification Agency (UPSOCA) established?",["2007","2011","2005","2013"],"a","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","UPPSC accepted 2007 (Government order dated 21 August 2007; registered under Societies Act in 2013)."],
+      [197,8,"Which is the most effective factor for increasing agricultural production in Uttar Pradesh ?",["Increasing use of high yield varieties of seeds.","Development of agricultural service centre","Agricultural credit facility","Kisan credit card yojana"],"a","U.P.R.O./A.R.O. (Pre) 2014","Use of High-Yielding Variety (HYV) seeds is the most effective driver of agricultural output."],
+      [198,8,"The agricultural growth rate targeted in the new agricultural policy of Uttar Pradesh is",["2%","3%","4%","5%"],"c","U.P.P.C.S. (Spl.) (Mains) 2004","The 2005 U.P. Agricultural Policy targeted 4% growth (the 2013 Agricultural Policy targets 5.1%)."],
+      [199,8,"What percentage of cultivable land of the country is situated in Uttar Pradesh ?",["15","17","19","20"],"*","U.P.P.C.S. (Spl.) (Mains) 2008","At the time of the question it was ~15%; per 2023-24 Land Use Statistics it is ~10.15%."],
+      [200,8,"Traditional land measurement unit in Uttar Pradesh is-",["Kanal","Marla","Bigha","Dhur"],"c","U.P. P.C.S (Mains) 2016","'Bigha' is the traditional land measurement unit in Uttar Pradesh."],
+      [201,8,"Who have been identified as marginal farmers in Uttar Pradesh?",["Who own less than one acre of land.","Who own less than one hectare of land.","Who own less than 2 hectares of land.","Who own less than 2.5 hectares of land"],"b","U.P.P.C.S. (Mains) 2005","Farmers owning less than 1 hectare of land are classified as marginal farmers (76.9% of holdings in U.P.)."],
+      [202,8,"Red soil is found in the district -",["Agra and Mathura","Etah and Mainpuri","Mirzapur and Jhansi","Sitapur and Barabanki"],"c","U.P.P.C.S. (Spl.) (Mains) 2004","Red soil (Parwa and Rakkar) is found in Jhansi division, Mirzapur, and Sonbhadra."],
+      [203,8,"In which of the following districts Mar soil is found?",["Kanpur","Pratapgarh","Sitapur","Jhansi"],"d","U.P. R.O./A.R.O. (Pre) 2016","Mar (Mad) black soil is found in the Bundelkhand region including Jhansi, Lalitpur, and Banda."],
+      [204,8,"The extent of 'usar' soil in Uttar Pradesh in million hectares is around :",["0.2","0.7","1.2","2.4"],"*","U.P.P.C.S. (Spl.) (Mains) 2004","Formerly ~1.3 million hectares; reduced via reclamation to 385 thousand hectares (2022-23)."],
+      [205,8,"Kharif crops are sown in Uttar Pradesh during-",["January-February","April-May","June-July","October-December"],"c","U.P.P.C.S. (Pre) 2008","Kharif crops in Uttar Pradesh are sown during June–July."],
+      [206,8,"Which of the following pulse crops occupies the largest area in U.P?",["Moong","Pigeon-pea","Pea","Gram"],"d","U.P. P.C.S. (Mains) 2014","Among the listed options, Gram occupies the largest area (overall #1 pulse in area in U.P. is Urad, followed by Gram)."],
+      [207,8,"Uttar Pradesh is the largest producer of which crop in India ?",["Food grain","Oilseeds","Pulses","Spices"],"a","U.P. P.C.S. (Spl.) (Pre) 2008","Uttar Pradesh ranks 1st in India in total food grain production (63.85 million tonnes, 17.85% share in 2024-25)."],
+      [208,8,"Uttar Pradesh ranks second in India in the production of-",["Sugarcane","Paddy","Wheat","Potato"],"*","U.P.P.C.S. (Spl.) (Mains) 2008","In 2023-24 U.P. ranked 2nd in Paddy (after Telangana), while in 2024-25 U.P. ranked 1st in Wheat, Paddy, Sugarcane, and Potato."],
+      [209,8,"Consider the following statements which are in regards to Uttar Pradesh :<br>1. It is largest milk producer State in the country.<br>2. Maximum potato is cultivated in it in the country.<br>3. It is major producer of sugar cane in the country.<br>4. It has third position in paddy production in the country.",["1, 2 and 4","1, 2 and 3","2, 3 and 4","1 and 2 only"],"b","U.P.B.E.O. (Pre) 2019","Statements 1, 2, and 3 are correct; U.P. ranks 1st in milk, potato, and sugarcane production."],
+      [210,8,"With reference to 'Uttar Pradesh', which of the following statement(s) is/are correct?<br>1. Uttar Pradesh is the leading producer of potato in the country.<br>2. The Government of India has approved the establishment of the South Asia Regional Centre of the International Potato Center in Aligarh.",["Only 2","Neither 1 nor 2","Both 1 and 2","Only 1"],"d","U.P.P.C.S. (Pre) 2025","U.P. is India's top potato producer, while the International Potato Center's South Asia Regional Centre (CSARC) was approved at Agra (Singna), not Aligarh."],
+      [211,8,"In India, Uttar Pradesh is the leading producer of -",["Barley","Rice","Bajra","Pulses"],"b","U.P.P.C.S. (Mains) 2002","In 2024-25, Uttar Pradesh is the leading producer of Rice (Paddy) among Indian states."],
+      [212,8,"In Uttar Pradesh, which of the following crops is grown in the least time?",["Gram","Masoor","Arhar","Moong"],"d","U.P. Lower Sub. (Spl.) (Pre) 2003","Moong (green gram) has the shortest crop duration (~60–65 days)."],
+      [213,8,"Which state was the leading producer of food grains in India in 2023-24?",["Maharashtra","Madhya Pradesh","Uttar Pradesh","Punjab"],"c","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","Uttar Pradesh was India's #1 food grain producing state in both 2023-24 (60.29 MT) and 2024-25 (63.85 MT)."],
+      [214,8,"The share of Uttar Pradesh in India's total foodgrains production during 2009-2012 has been nearly",["Half","One-third","One-fourth","One-fifth"],"d","U.P.P.C.S. (Mains) 2012","Uttar Pradesh accounts for roughly one-fifth (~18–20%) of India's total food grain output."],
+      [215,8,"What percentage does Uttar Pradesh contribute to the Mentha oil production of India?",["60%","85%","75%","90%"],"b","U.P.R.O./A.R.O. (Pre) 2017","Uttar Pradesh contributes ~80–85% of India's total mentha oil production."],
+      [216,8,"The main crop of Uttar Pradesh is",["Maize","Paddy","Sugarcane","Wheat"],"d","U.P.P.C.S. (Mains) 2010","Wheat is the main food crop of Uttar Pradesh (largest cultivated area and output)."],
+      [217,8,"The contribution of Uttar Pradesh in total production of wheat in India is about",["30%","31%","32%","33%"],"b","U.P.P.C.S. (Mains) 2013","U.P. contributes ~30.23% to 32.4% of India's total wheat output."],
+      [218,8,"The rank of Uttar Pradesh in rice cultivated area in India is:",["First","Second","Third","Fourth"],"a","U.P.P.C.S. (Mains) 2006","Uttar Pradesh ranks 1st in India in rice cultivated area."],
+      [219,8,"In which region of Uttar Pradesh soyabean is mainly grown?",["Eastern region","Central region","Vindhya region","Bundelkhand region"],"d","U.P.R.O./A.R.O. (Mains) 2014","Soybean is mainly cultivated in the Bundelkhand region of Uttar Pradesh."],
+      [220,8,"In Uttar Pradesh saffron is produced in",["Tarai region","Mountainous region","Plain region","Plateau region"],"*","U.P. P.C.S. (Mains) 2016","Before the creation of Uttarakhand in 2000, saffron was produced in the hilly region of undivided U.P."],
+      [221,8,"In Uttar Pradesh the largest producing district of Amla is-",["Raebareli","Pratapgarh","Faizabad","Allahabad"],"b","U.P.P.C.S. (Mains) 2011, 2012; U.P.P.C.S. (Pre) 2008","Pratapgarh is the top Amla-producing district in Uttar Pradesh."],
+      [222,8,"Which one of the following districts of Uttar Pradesh is leading producer of orange?",["Farukhabad","Lakhimpur","Saharanpur","Balrampur"],"c","U.P.B.E.O. (Pre) 2019; U.P. Lower Sub. (Mains) 2015","Saharanpur is the leading orange-producing district in U.P."],
+      [223,8,"Which district of Uttar Pradesh is the largest producer of Dusahari Mango?",["Agra","Lucknow","Varanasi","Pratapgarh"],"b","U.P. R.O./A.R.O. (Pre) 2017","Lucknow (especially Malihabad) is the largest producer of Dashehari mango."],
+      [224,8,"The variety of mango which occupies the largest area in Uttar Pradesh is :",["Chausa","Dashehari","Langra","Safeda"],"b","U.P.P.C.S. (Mains) 2006","Dashehari occupies the largest mango cultivation area in U.P."],
+      [225,8,"Consider the following statements to explain why Uttar Pradesh is called the 'Sugar-bowl of India':<br>1. U.P has the highest production of sugarcane.<br>2. U.P. has the sugarcane engineering education institutes.<br>3. U.P. has the largest number of sugar mills.<br>4. U.P. has the highest number of sugarcane growers.",["Only 1 and 3","Only 1 and 2","Only 1, 2 and 4","Only 2, 3 and 4"],"c","U.P. R.O./A.R.O. (Pre) 2017","Statements 1, 2, and 4 are correct (Maharashtra leads in number of operating sugar mills)."],
+      [226,8,"Which cash crop makes an important contribution to the agricultural economy of Uttar Pradesh?",["Maize","Cotton","Sugarcane","Wheat"],"c","U.P.R.O./A.R.O. (Pre) (Re-Exam) 2023","Sugarcane is U.P.'s most important cash crop, contributing 19.4% to Crop GSVA and 48.57% of national sugarcane output."],
+
+      // --- CHAPTER 10: Dams, Rivers and Means of Irrigation (19 Qs: 227-245) ---
+      [227,9,"The beneficiary district of Uttar Pradesh, by Arjun dam canal, is -",["Etah","Etawa","Gorakhpur","Hamirpur"],"d","U.P.P.C.S. (Pre) 2007","Arjun Dam (built on Arjun River at Charkhari, Mahoba) irrigates Mahoba and Hamirpur districts."],
+      [228,9,"On which river Parichha Dam in Uttar Pradesh is located?",["Betwa","Ken","Rihand","Rohini"],"a","U.P.P.C.S. (Spl.) (Mains) 2008","Parichha Dam in Jhansi is built on the Betwa River."],
+      [229,9,"Rani Laxmi Bai Dam is located on -",["Betwa","Ken","Rihand","Tons"],"a","U.P.P.C.S. (Mains) 2009, 2012","Rani Lakshmibai Dam (Rajghat Dam) is built on the Betwa River in Lalitpur."],
+      [230,9,"Which one of the following dam is not located in Uttar Pradesh?",["Adwa","Ahraura","Badua","Baghelkhand"],"c","U.P.P.C.S. (Mains) 2022","Badua Dam is in Banka district of Bihar; Adwa & Ahraura are in Mirzapur and Baghelkhand is in Balrampur."],
+      [231,9,"The first floating solar power plant in Uttar Pradesh is built on which of the following dams?",["Matatila Dam","Rajghat Dam","Dhanraul Dam","Rihand Dam"],"d","U.P.B.E.O. (Pre) 2019","U.P.'s first floating solar power plant (150 MW) is built on Rihand Dam in Sonbhadra."],
+      [232,9,"Which one of the following is drinking water project in Uttar Pradesh ?",["Sharda Sahayak Canal Project","Gyanpur Pump and Canal Project","Gokul Barrage Project","Pathrai Dam"],"c","U.P.P.C.S. (Mains) 2002","Gokul Barrage on the Yamuna near Mathura is a drinking water project for Agra and Mathura."],
+      [233,9,"The longest canal of Uttar Pradesh is :",["Lower Ganga Canal","Ghaghara Canal","Sharda Canal","Ken Canal"],"c","U.P.P.C.S. (Mains) 2006","Sharda Canal (opened in 1928 from Banbasa, total length 9,961.3 km) is the longest canal system in U.P."],
+      [234,9,"The Lower Ganga Canal is emerged out of the Ganga at-",["Bareilly","Haridwar","Kanpur","Narora"],"d","U.P.P.C.S. (Spl.) (Mains) 2004","The Lower Ganga Canal (opened 1878) originates from the Ganga at Narora (Bulandshahr)."],
+      [235,9,"Which of the following districts are benefitted by the Middle Ganga Canal ?<br>1. Agra &nbsp; 2. Mathura &nbsp; 3. Aligarh &nbsp; 4. Hathras",["1 and 2 only","2 and 3 only","1, 2 and 3 only","2, 3 and 4 only"],"d","U.P.P.C.S. (Mains) 2005","Middle Ganga Canal (from Bijnor barrage) benefits Ghaziabad, Bulandshahr, Aligarh, Mathura, Hathras, and Firozabad."],
+      [236,9,"Which one of the following pairs is not correctly matched ? (City/Town — River)",["Bithoor — Ganga","Gorakhpur — Rapti","Jaunpur — Sai","Kaushambi — Yamuna"],"c","U.P.P.C.S. (Mains) 2010","Jaunpur city is situated on the banks of the Gomti River (not Sai)."],
+      [237,9,"Which of the following is not correctly matched?",["Ganga — Varanasi","Gomti — Sultanpur","Kosi — Gorakhpur","Saryu — Ayodhya"],"c","U.P.R.O./A.R.O. (Mains) 2010","Gorakhpur is situated on the banks of the Rapti River, not Kosi."],
+      [238,9,"Which of the following rivers of Uttar Pradesh do not originate in the Himalayas ?<br>(1) Gomti &nbsp; (2) Ramganga &nbsp; (3) Betwa &nbsp; (4) Sharda",["1 and 2","2 and 3","1 and 3","3 and 4"],"c","U.P.P.C.S. (Spl.) (Mains) 2004","Gomti originates from Fulhar Jheel in Pilibhit plains and Betwa originates in the Vindhyan range (Raisen, M.P.)."],
+      [239,9,"River Ganga enters in Uttar Pradesh from which district?",["Bijnor","Meerut","Saharanapur","J.P. Nagar"],"a","U.P.R.O./A.R.O. (Mains) 2021","The Ganga enters U.P. through Bijnor district and exits via Ballia district."],
+      [240,9,"Which one of the following rivers does not pass through Uttar Pradesh ?",["Ganga","Yamuna","Ramganga","Jhelum"],"d","U.P.P.C.S. (Mains) 2004","The Jhelum River flows through Jammu & Kashmir and Pakistan, not Uttar Pradesh."],
+      [241,9,"Which of the following statement is correct?<br>1. Ram Ganga river joins the Ganga at Kannauj.<br>2. River Betwa joins the Yamuna near Prayagraj.",["Only 1","Both 1 and 2","Only 2","Neither 1 nor 2"],"a","U.P.P.S.C. (Pre) 2023","Ramganga joins the Ganga near Kannauj, while Betwa joins the Yamuna near Hamirpur."],
+      [242,9,"Which of the following regions in Uttar Pradesh is most affected by floods?",["Western region","Eastern region","Central region","North region"],"b","U.P.P.C.S. (Mains) 2012","Eastern Uttar Pradesh (Purvanchal) is the most flood-affected region of the state."],
+      [243,9,"Main sources of irrigation in Uttar Pradesh -<br>1. Canal &nbsp; 2. Tubewell &nbsp; 3. Ponds & Wells &nbsp; 4. Other sources<br>The correct order based on their importance is -",["1, 2, 3, 4","2, 1, 3, 4","2, 4, 1, 3","1, 4, 2, 3"],"b","U.P.P.C.S. (Spl.) (Mains) 2004","Share in net irrigated area (2022-23): Tube-wells (74.1%) > Canals (15.7%) > Wells/Ponds (9.6%) > Others (0.6%)."],
+      [244,9,"What is the percentage of canal irrigation of the total irrigated area in the state of Uttar Pradesh?",["30 percent","29 percent","28 percent","27 percent"],"*","U.P.R.O./A.R.O (Re-Exam) (Pre) 2016","UPPSC accepted 30% (a) at the time; per U.P. Statistical Diary 2024, canals account for 15.7% of net irrigated area."],
+      [245,9,"Which of the following district in Uttar Pradesh is most affected by gully erosion?",["Etawah","Gorakhpur","Farukhabad","Meerut"],"a","U.P.P.C.S. (Mains) 2011","Etawah district (along the Chambal and Yamuna ravines) is the most affected by gully erosion."],
+
+      // --- CHAPTER 11: Transportation (13 Qs: 246-258) ---
+      [246,10,"Which of the following city of Uttar Pradesh is not connected by National Highway-2?",["Agra","Allahabad","Lucknow","Varanasi"],"c","U.P.P.C.S. (Mains) 2007","Old NH-2 (now NH-19) passes through Mathura, Agra, Kanpur, Prayagraj, and Varanasi—not Lucknow."],
+      [247,10,"G.T. road does not pass through -",["Allahabad","Agra","Aligarh","Mughalsarai"],"c","U.P.P.C.S. (Mains) 2012","Grand Trunk Road does not pass through Aligarh."],
+      [248,10,"Which one of the following is not a part of the Buddhist circuits in Uttar Pradesh?",["Kapilvastu","Kushinagar","Sankisa","Shravasti"],"*","U.P.P.C.S. (Mains) 2010","All four—Kapilavastu, Kushinagar, Sankisa, and Shravasti (along with Sarnath & Kaushambi)—are part of the U.P. Buddhist Circuit."],
+      [249,10,"The North-South and East-West corridors of National highway development project meet at -",["Kanpur","Jhansi","Lucknow","Varanasi"],"b","U.P.P.C.S. (Pre) 2013; U.P.P.C.S. (Mains) 2009","The North-South and East-West Corridors of NHDP intersect at Jhansi."],
+      [250,10,"The length of Agra-Lucknow Express Highway is approximately:",["300 kms","250 kms","350 kms","400 kms"],"a","U.P. P.C.S. (Mains) 2017","The Agra-Lucknow Expressway is 302.222 km (~300 km) long."],
+      [251,10,"Yamuna Expressway, is -",["From Noida to Greater Noida","From Greater Noida to Agra","From Lucknow to Agra","From Agra to Allahabad"],"b","U.P.P.C.S. (Mains) 2012","The 165.537 km Yamuna Expressway connects Greater Noida to Agra."],
+      [252,10,"'Purvanchal Express Way' in Uttar Pradesh will not pass through which of the following cities?",["Faizabad","Basti","Azamgarh","Mau"],"b","U.P.P.C.S. (Pre) 2018","The 341-km Purvanchal Expressway connects Lucknow to Ghazipur via Ayodhya (Faizabad), Azamgarh, and Mau—not Basti."],
+      [253,10,"Janarath is the name given",["To promote rural communication in Uttar Pradesh.","To increase transport facilities in the country.","To start bus service between India and Bangladesh by Government of India.","To low-cost AC bus service started by Government of Uttar Pradesh."],"d","U.P.R.O./A.R.O. (Pre) 2014","'Janrath' is the low-cost AC bus service launched by the Uttar Pradesh Government."],
+      [254,10,"The Taj International Airport is being built in the district of -",["Agra","Firozabad","Gautam Buddha Nagar","Mathura"],"c","U.P.P.C.S. (Mains) Spl. 2004","Being constructed at Jewar in Gautam Buddha Nagar district, now named Noida International Airport."],
+      [255,10,"Which of the following Airports in Uttar Pradesh has been granted International Status on 24th June 2020 by Union Cabinet of India?",["Agra Airport","Prayagraj Airport","Gorakhpur Airport","Kushinagar Airport"],"d","U.P.P.C.S. (Pre) 2020","Kushinagar Airport was granted International Airport status on 24 June 2020."],
+      [256,10,"Rajiv Gandhi National Aviation University is situated in U.P. at",["Noida","Agra","Fursatganj","Varanasi"],"c","U.P.R.O./A.R.O (Mains) 2016","Rajiv Gandhi National Aviation University is located at Fursatganj (Amethi district)."],
+      [257,10,"Match List-I with List-II and select the correct answer from the code given below :"+tbl("List-I (City)","List-II (Airport)",[["A. Lucknow","1. Babatpur"],["B. Varanasi","2. Kheriya"],["C. Kanpur","3. Amausi"],["D. Agra","4. Chakeri"]]),["A-4, B-3, C-1, D-2","A-2, B-1, C-4, D-3","A-3, B-2, C-1, D-4","A-3, B-1, C-4, D-2"],"d","U.P. Lower Sub. (Pre) 2008","Lucknow — Amausi; Varanasi — Babatpur; Kanpur — Chakeri; Agra — Kheria."],
+      [258,10,"Which one of the following pairs is not correctly matched? (City — Airport)",["Kanpur — Chakeri","Varanasi — Babatpur","Lucknow — Amausi","Agra — Fursatganj"],"d","U.P.P.C.S. (Mains) 2014","Agra has Kheria Airport; Fursatganj Airport is in Amethi."]
+    ];
+
+    // Unpack compact tuples into full question objects at runtime
+    function parseKeyIndices(keyStr, optLen) {
+      if (keyStr === '*') {
+        return Array.from({ length: optLen }, (_, i) => i);
+      }
+      const map = { a: 0, b: 1, c: 2, d: 3, e: 4 };
+      const letters = keyStr.toLowerCase().match(/[a-e]/g) || [];
+      return letters.map(ch => map[ch]).filter(idx => idx < optLen);
+    }
+
+    const QUESTIONS = RAW_TUPLES.map(t => ({
+      id: t[0],
+      chapter: CHAPTERS[t[1]],
+      q: t[2],
+      options: t[3],
+      officialKey: t[4] === '*' ? '(*)' : `(${t[4]})`,
+      ans: parseKeyIndices(t[4], t[3].length),
+      exam: t[5],
+      exp: t[6]
+    }));
+
+    // =========================================================================
+    // 3. STATE & LOCALSTORAGE PERSISTENCE
+    // =========================================================================
+    const STORAGE_KEY = 'uppsc_upspecial_part1_v1';
+
+    let state = {
+      answers: {},
+      marked: {},
+      activeChapter: 'ALL',
+      mode: 'practice',
+      negMarking: true,
+      currentIndex: 0,
+      statusFilter: 'all',
+      elapsedSeconds: 0
+    };
+
+    let timerHandle = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) state = { ...state, ...JSON.parse(raw) };
+      } catch (e) {}
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 4. HELPERS & RENDERING
+    // =========================================================================
+    function isRight(q, chosenIdx) {
+      if (chosenIdx === undefined || chosenIdx === null) return false;
+      return q.ans.includes(chosenIdx);
+    }
+
+    function getFiltered() {
+      if (state.activeChapter === 'ALL') return QUESTIONS;
+      return QUESTIONS.filter(q => q.chapter === state.activeChapter);
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60).toString().padStart(2, '0');
+      const s = (sec % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function renderHeader() {
+      document.getElementById('hdrTotalQ').textContent = QUESTIONS.length;
+      const pBtn = document.getElementById('btnModePractice');
+      const eBtn = document.getElementById('btnModeExam');
+      pBtn.className = state.mode === 'practice'
+        ? 'px-2.5 py-1 rounded-md font-bold bg-amber-500 text-slate-950 transition'
+        : 'px-2.5 py-1 rounded-md font-semibold text-slate-300 hover:text-white transition';
+      eBtn.className = state.mode === 'exam'
+        ? 'px-2.5 py-1 rounded-md font-bold bg-amber-500 text-slate-950 transition'
+        : 'px-2.5 py-1 rounded-md font-semibold text-slate-300 hover:text-white transition';
+
+      const nOn = document.getElementById('btnNegOn');
+      const nOff = document.getElementById('btnNegOff');
+      nOn.className = state.negMarking
+        ? 'px-2.5 py-1 rounded-md font-bold bg-emerald-500 text-slate-950 transition'
+        : 'px-2.5 py-1 rounded-md font-semibold text-slate-300 hover:text-white transition';
+      nOff.className = !state.negMarking
+        ? 'px-2.5 py-1 rounded-md font-bold bg-emerald-500 text-slate-950 transition'
+        : 'px-2.5 py-1 rounded-md font-semibold text-slate-300 hover:text-white transition';
+
+      let solved = 0, right = 0, wrong = 0;
+      QUESTIONS.forEach(q => {
+        const a = state.answers[q.id];
+        if (a !== undefined) {
+          solved++;
+          if (isRight(q, a)) right++;
+          else wrong++;
+        }
+      });
+      document.getElementById('hdrSolved').textContent = solved;
+      document.getElementById('hdrRight').textContent = right;
+      document.getElementById('hdrWrong').textContent = wrong;
+    }
+
+    function renderChapterFilters() {
+      const sel = document.getElementById('chapterSelect');
+      let optHtml = `<option value="ALL" ${state.activeChapter === 'ALL' ? 'selected' : ''}>All 11 Chapters (${QUESTIONS.length} Questions)</option>`;
+      CHAPTERS.forEach((ch, idx) => {
+        const chQs = QUESTIONS.filter(q => q.chapter === ch);
+        const solved = chQs.filter(q => state.answers[q.id] !== undefined).length;
+        optHtml += `<option value="${ch}" ${state.activeChapter === ch ? 'selected' : ''}>${idx + 1}. ${ch} (${solved}/${chQs.length})</option>`;
+      });
+      sel.innerHTML = optHtml;
+
+      const pills = document.getElementById('chapterPills');
+      let pHtml = `<button onclick="selectChapter('ALL')" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-bold border transition ${
+        state.activeChapter === 'ALL' ? 'bg-slate-900 text-amber-400 border-slate-900' : 'bg-slate-50 hover:bg-slate-200 text-slate-700 border-slate-300'
+      }">All (${QUESTIONS.length})</button>`;
+
+      CHAPTERS.forEach((ch, idx) => {
+        const chQs = QUESTIONS.filter(q => q.chapter === ch);
+        const solved = chQs.filter(q => state.answers[q.id] !== undefined).length;
+        const active = state.activeChapter === ch;
+        pHtml += `<button onclick="selectChapter('${ch.replace(/'/g, "\\'")}')" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-bold border transition ${
+          active ? 'bg-slate-900 text-amber-400 border-slate-900' : 'bg-slate-50 hover:bg-slate-200 text-slate-700 border-slate-300'
+        }">${idx + 1}. ${ch} <span class="opacity-75">(${solved}/${chQs.length})</span></button>`;
+      });
+      pills.innerHTML = pHtml;
+
+      const list = getFiltered();
+      let r = 0, w = 0;
+      list.forEach(q => {
+        const a = state.answers[q.id];
+        if (a !== undefined) {
+          if (isRight(q, a)) r++;
+          else w++;
+        }
+      });
+      document.getElementById('fltTotal').textContent = list.length;
+      document.getElementById('fltRight').textContent = r;
+      document.getElementById('fltWrong').textContent = w;
+    }
+
+    function renderQuestion() {
+      const list = getFiltered();
+      if (!list.length) return;
+      if (state.currentIndex >= list.length) state.currentIndex = 0;
+      if (state.currentIndex < 0) state.currentIndex = 0;
+
+      const q = list[state.currentIndex];
+      const chosen = state.answers[q.id];
+      const hasAns = chosen !== undefined;
+      const marked = !!state.marked[q.id];
+
+      document.getElementById('qBadgeNum').textContent = `Q. ${state.currentIndex + 1} / ${list.length} (Book #${q.id})`;
+      document.getElementById('qBadgeChapter').textContent = q.chapter;
+      document.getElementById('qBadgeExam').textContent = q.exam;
+      document.getElementById('qText').innerHTML = q.q;
+
+      const markBtn = document.getElementById('btnMarkReview');
+      markBtn.className = marked
+        ? 'px-3 py-1.5 rounded-lg border border-amber-500 bg-amber-100 text-amber-950 text-xs font-extrabold transition'
+        : 'px-3 py-1.5 rounded-lg border border-slate-300 bg-white hover:bg-amber-50 text-slate-700 text-xs font-bold transition';
+      markBtn.textContent = marked ? '🚩 Marked' : '🚩 Mark for Review';
+
+      const letters = ['a', 'b', 'c', 'd', 'e'];
+      document.getElementById('optionsBox').innerHTML = q.options.map((opt, idx) => {
+        const selected = chosen === idx;
+        const correct = isRight(q, idx);
+        let boxCls = 'border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-900';
+        let badgeCls = 'bg-white border-slate-300 text-slate-700';
+        let tag = '';
+
+        if (state.mode === 'practice' && hasAns) {
+          if (correct) {
+            boxCls = 'border-emerald-600 bg-emerald-50 text-emerald-950 ring-2 ring-emerald-500/20';
+            badgeCls = 'bg-emerald-600 border-emerald-600 text-white';
+            tag = '<span class="ml-auto text-emerald-700 font-extrabold text-xs sm:text-sm">✓ Right</span>';
+          } else if (selected && !correct) {
+            boxCls = 'border-rose-600 bg-rose-50 text-rose-950 ring-2 ring-rose-500/20';
+            badgeCls = 'bg-rose-600 border-rose-600 text-white';
+            tag = '<span class="ml-auto text-rose-700 font-extrabold text-xs sm:text-sm">✕ Wrong</span>';
+          } else {
+            boxCls = 'border-slate-200 bg-white opacity-65 text-slate-600';
+          }
+        } else if (selected) {
+          boxCls = 'border-slate-900 bg-indigo-50 text-slate-950 ring-2 ring-slate-900/15';
+          badgeCls = 'bg-slate-900 border-slate-900 text-amber-400';
+          tag = '<span class="ml-auto text-slate-800 font-bold text-xs">Selected</span>';
+        }
+
+        return `
+          <button onclick="selectOption(${idx})" class="w-full text-left p-3.5 sm:p-4 rounded-xl border-2 transition flex items-center gap-3.5 cursor-pointer ${boxCls}">
+            <span class="w-8 h-8 rounded-lg border flex items-center justify-center font-extrabold text-xs sm:text-sm shrink-0 uppercase ${badgeCls}">${letters[idx]}</span>
+            <span class="text-sm sm:text-[15px] font-medium leading-snug">${opt}</span>
+            ${tag}
+          </button>
+        `;
+      }).join('');
+
+      const expPanel = document.getElementById('expPanel');
+      if (state.mode === 'practice' && hasAns) {
+        const right = isRight(q, chosen);
+        expPanel.classList.remove('hidden');
+        expPanel.className = `rounded-xl border-2 p-4 sm:p-5 ${right ? 'bg-emerald-50/90 border-emerald-300' : 'bg-rose-50/85 border-rose-300'}`;
+        document.getElementById('expVerdict').innerHTML = right
+          ? `<span class="text-emerald-800">✓ Correct Answer! Official UPPSC Key: ${q.officialKey}</span>`
+          : `<span class="text-rose-700">✕ Wrong Answer! Official UPPSC Key: ${q.officialKey}</span>`;
+        document.getElementById('expBody').innerHTML = `<p>${q.exp}</p>`;
+      } else {
+        expPanel.classList.add('hidden');
+      }
+
+      document.getElementById('btnPrev').disabled = state.currentIndex === 0;
+      document.getElementById('btnNext').textContent = state.currentIndex === list.length - 1 ? 'Finish & View Scorecard ✓' : 'Save & Next →';
+    }
+
+    function renderGrid() {
+      const list = getFiltered();
+      let cRight = 0, cWrong = 0, cMarked = 0, cUnans = 0;
+
+      list.forEach(q => {
+        const a = state.answers[q.id];
+        if (state.marked[q.id]) cMarked++;
+        if (a === undefined) cUnans++;
+        else if (isRight(q, a)) cRight++;
+        else cWrong++;
+      });
+
+      const filters = [
+        { id: 'all', label: `All (${list.length})` },
+        { id: 'right', label: `Right (${cRight})` },
+        { id: 'wrong', label: `Wrong (${cWrong})` },
+        { id: 'unanswered', label: `Unanswered (${cUnans})` },
+        { id: 'marked', label: `Marked (${cMarked})` }
+      ];
+
+      document.getElementById('statusFilterBar').innerHTML = filters.map(f => `
+        <button onclick="setStatusFilter('${f.id}')" class="px-2 py-1 rounded-md text-[11px] font-bold border transition ${
+          state.statusFilter === f.id ? 'bg-slate-900 text-amber-400 border-slate-900' : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
+        }">${f.label}</button>
+      `).join('');
+
+      let html = '';
+      list.forEach((q, idx) => {
+        const a = state.answers[q.id];
+        const hasAns = a !== undefined;
+        const right = hasAns && isRight(q, a);
+        const wrong = hasAns && !right;
+        const mk = !!state.marked[q.id];
+        const curr = idx === state.currentIndex;
+
+        if (state.statusFilter === 'right' && !right) return;
+        if (state.statusFilter === 'wrong' && !wrong) return;
+        if (state.statusFilter === 'unanswered' && hasAns) return;
+        if (state.statusFilter === 'marked' && !mk) return;
+
+        // SOLID GREEN FOR RIGHT, SOLID RED FOR WRONG, AMBER FOR MARKED
+        let btnCls = 'bg-white hover:bg-slate-100 text-slate-700 border-slate-300';
+        if (hasAns) {
+          if (state.mode === 'practice') {
+            btnCls = right
+              ? 'bg-emerald-600 text-white border-emerald-700'
+              : 'bg-rose-600 text-white border-rose-700';
+          } else {
+            btnCls = 'bg-indigo-600 text-white border-indigo-700';
+          }
+        } else if (mk) {
+          btnCls = 'bg-amber-500 text-white border-amber-600';
+        }
+
+        const ring = curr ? 'ring-2 ring-offset-1 ring-slate-900 font-extrabold scale-105 z-10' : 'font-bold';
+        const dot = mk && hasAns ? 'after:content-[""] after:w-2 after:h-2 after:rounded-full after:bg-amber-400 after:absolute after:-top-0.5 after:-right-0.5' : '';
+
+        html += `<button onclick="jumpToIndex(${idx})" class="relative h-9 rounded-lg border text-xs transition flex items-center justify-center ${btnCls} ${ring} ${dot}" title="Q.${idx + 1} — ${q.chapter}">${idx + 1}</button>`;
+      });
+
+      document.getElementById('questionGrid').innerHTML = html || `<div class="col-span-full text-center py-6 text-xs text-slate-500 font-semibold">No questions in this filter.</div>`;
+      document.getElementById('legRight').textContent = cRight;
+      document.getElementById('legWrong').textContent = cWrong;
+      document.getElementById('legMarked').textContent = cMarked;
+      document.getElementById('legUnans').textContent = cUnans;
+    }
+
+    // =========================================================================
+    // 5. USER INTERACTIONS
+    // =========================================================================
+    function selectOption(idx) {
+      const list = getFiltered();
+      const q = list[state.currentIndex];
+      state.answers[q.id] = idx;
+      saveState();
+      renderHeader();
+      renderChapterFilters();
+      renderQuestion();
+      renderGrid();
+    }
+
+    function clearCurrentAnswer() {
+      const list = getFiltered();
+      const q = list[state.currentIndex];
+      delete state.answers[q.id];
+      saveState();
+      renderHeader();
+      renderChapterFilters();
+      renderQuestion();
+      renderGrid();
+    }
+
+    function toggleMark() {
+      const list = getFiltered();
+      const q = list[state.currentIndex];
+      if (state.marked[q.id]) delete state.marked[q.id];
+      else state.marked[q.id] = true;
+      saveState();
+      renderQuestion();
+      renderGrid();
+    }
+
+    function moveQuestion(delta) {
+      const list = getFiltered();
+      const next = state.currentIndex + delta;
+      if (next >= list.length) {
+        openScorecardModal();
+        return;
+      }
+      if (next >= 0) {
+        state.currentIndex = next;
+        saveState();
+        renderQuestion();
+        renderGrid();
+      }
+    }
+
+    function jumpToIndex(idx) {
+      state.currentIndex = idx;
+      saveState();
+      renderQuestion();
+      renderGrid();
+      const sb = document.getElementById('gridSidebar');
+      if (window.innerWidth < 1024 && !sb.classList.contains('hidden')) toggleMobileGrid();
+    }
+
+    function jumpToInputQ() {
+      const inp = document.getElementById('jumpQInput');
+      const val = parseInt(inp.value, 10);
+      const list = getFiltered();
+      if (!isNaN(val) && val >= 1 && val <= list.length) {
+        jumpToIndex(val - 1);
+        inp.value = '';
+      }
+    }
+
+    function selectChapter(ch) {
+      state.activeChapter = ch;
+      state.currentIndex = 0;
+      saveState();
+      renderChapterFilters();
+      renderQuestion();
+      renderGrid();
+    }
+
+    function setMode(m) {
+      state.mode = m;
+      saveState();
+      renderHeader();
+      renderQuestion();
+      renderGrid();
+    }
+
+    function setNegMarking(flag) {
+      state.negMarking = flag;
+      saveState();
+      renderHeader();
+      if (!document.getElementById('scorecardModal').classList.contains('hidden')) renderScorecard();
+    }
+
+    function setStatusFilter(f) {
+      state.statusFilter = f;
+      saveState();
+      renderGrid();
+    }
+
+    function toggleMobileGrid() {
+      const sb = document.getElementById('gridSidebar');
+      if (sb.classList.contains('hidden')) {
+        sb.classList.remove('hidden');
+        sb.classList.add('fixed', 'inset-x-3', 'bottom-3', 'top-20', 'z-50', 'shadow-2xl');
+      } else {
+        sb.classList.add('hidden');
+        sb.classList.remove('fixed', 'inset-x-3', 'bottom-3', 'top-20', 'z-50', 'shadow-2xl');
+      }
+    }
+
+    // =========================================================================
+    // 6. ANALYTICS / SCORECARD & DOWNLOAD HTML
+    // =========================================================================
+    function openScorecardModal() {
+      renderScorecard();
+      document.getElementById('scorecardModal').classList.remove('hidden');
+    }
+
+    function closeScorecardModal() {
+      document.getElementById('scorecardModal').classList.add('hidden');
+    }
+
+    function renderScorecard() {
+      let r = 0, w = 0, u = 0;
+      QUESTIONS.forEach(q => {
+        const a = state.answers[q.id];
+        if (a === undefined) u++;
+        else if (isRight(q, a)) r++;
+        else w++;
+      });
+
+      const att = r + w;
+      const net = Math.max(0, r - (state.negMarking ? w * (1 / 3) : 0));
+      const acc = att > 0 ? ((r / att) * 100).toFixed(1) : '0.0';
+
+      const kpis = [
+        { lbl: 'Net Score', val: `${net.toFixed(2)} / ${QUESTIONS.length}`, cls: 'bg-amber-50 border-amber-300 text-amber-950' },
+        { lbl: 'Right (Green)', val: r, cls: 'bg-emerald-50 border-emerald-300 text-emerald-950' },
+        { lbl: 'Wrong (Red)', val: w, cls: 'bg-rose-50 border-rose-300 text-rose-950' },
+        { lbl: 'Accuracy %', val: `${acc}%`, cls: 'bg-indigo-50 border-indigo-300 text-indigo-950' },
+        { lbl: 'Time Taken', val: formatTime(state.elapsedSeconds), cls: 'bg-slate-100 border-slate-300 text-slate-900' }
+      ];
+
+      document.getElementById('kpiSummaryRow').innerHTML = kpis.map(k => `
+        <div class="rounded-xl border p-3 ${k.cls}">
+          <div class="text-[11px] font-bold uppercase opacity-75">${k.lbl}</div>
+          <div class="text-lg font-extrabold mt-0.5">${k.val}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('chapterAnalyticsBody').innerHTML = CHAPTERS.map((ch, idx) => {
+        const chQs = QUESTIONS.filter(q => q.chapter === ch);
+        let cr = 0, cw = 0;
+        chQs.forEach(q => {
+          const a = state.answers[q.id];
+          if (a !== undefined) {
+            if (isRight(q, a)) cr++;
+            else cw++;
+          }
+        });
+        const catt = cr + cw;
+        const cacc = catt > 0 ? Math.round((cr / catt) * 100) : 0;
+        const badge = catt === 0 ? 'bg-slate-100 text-slate-600' : cacc >= 75 ? 'bg-emerald-100 text-emerald-800' : cacc >= 50 ? 'bg-amber-100 text-amber-800' : 'bg-rose-100 text-rose-800';
+
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-2.5 px-3 font-bold text-slate-500">${idx + 1}</td>
+            <td class="py-2.5 px-3 font-bold text-slate-900">${ch}</td>
+            <td class="py-2.5 px-3 text-center font-semibold">${chQs.length}</td>
+            <td class="py-2.5 px-3 text-center font-extrabold text-emerald-700">${cr}</td>
+            <td class="py-2.5 px-3 text-center font-extrabold text-rose-700">${cw}</td>
+            <td class="py-2.5 px-3 text-center"><span class="px-2 py-0.5 rounded-full text-xs font-extrabold ${badge}">${catt === 0 ? 'Unattempted' : cacc + '%'}</span></td>
+            <td class="py-2.5 px-3 text-right">
+              <button onclick="practiceChapterFromModal('${ch.replace(/'/g, "\\'")}')" class="px-3 py-1 rounded-md bg-slate-900 hover:bg-slate-800 text-amber-400 font-bold text-xs">
+                Practice Chapter
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function practiceChapterFromModal(ch) {
+      closeScorecardModal();
+      selectChapter(ch);
+    }
+
+    function downloadStandaloneHTML() {
+      const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'upspecial_part1_complete.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    // =========================================================================
+    // 7. TIMER, RESET & KEYBOARD SHORTCUTS
+    // =========================================================================
+    function startTimer() {
+      clearInterval(timerHandle);
+      document.getElementById('timerBox').textContent = formatTime(state.elapsedSeconds);
+      timerHandle = setInterval(() => {
+        state.elapsedSeconds++;
+        document.getElementById('timerBox').textContent = formatTime(state.elapsedSeconds);
+        if (state.elapsedSeconds % 10 === 0) saveState();
+      }, 1000);
+    }
+
+    function openResetModal() { document.getElementById('resetModal').classList.remove('hidden'); }
+    function closeResetModal() { document.getElementById('resetModal').classList.add('hidden'); }
+
+    function confirmReset() {
+      localStorage.removeItem(STORAGE_KEY);
+      state = { answers: {}, marked: {}, activeChapter: 'ALL', mode: 'practice', negMarking: true, currentIndex: 0, statusFilter: 'all', elapsedSeconds: 0 };
+      closeResetModal();
+      closeScorecardModal();
+      renderHeader();
+      renderChapterFilters();
+      renderQuestion();
+      renderGrid();
+      saveState();
+    }
+
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('resetModal').classList.contains('hidden')) return;
+      if (!document.getElementById('scorecardModal').classList.contains('hidden')) return;
+      if (['SELECT', 'INPUT'].includes(document.activeElement.tagName)) return;
+
+      const list = getFiltered();
+      const q = list[state.currentIndex];
+      if (!q) return;
+
+      const k = e.key.toLowerCase();
+      if (k === 'a' || k === '1') selectOption(0);
+      else if (k === 'b' || k === '2') selectOption(1);
+      else if (k === 'c' || k === '3') selectOption(2);
+      else if (k === 'd' || k === '4') selectOption(3);
+      else if ((k === 'e' || k === '5') && q.options.length > 4) selectOption(4);
+      else if (e.key === 'ArrowRight') moveQuestion(1);
+      else if (e.key === 'ArrowLeft') moveQuestion(-1);
+      else if (k === 'm') toggleMark();
+    });
+
+    window.onload = function () {
+      loadState();
+      renderHeader();
+      renderChapterFilters();
+      renderQuestion();
+      renderGrid();
+      startTimer();
+    };
+  </script>
+</body>
+</html>
